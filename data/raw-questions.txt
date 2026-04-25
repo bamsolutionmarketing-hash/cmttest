@@ -1,0 +1,1091 @@
+A|A1|What is the standard unit size for a Mini Lot in Forex?|10,000 units
+A|A1|In the currency pair GBP/JPY, what is the Base Currency?|GBP
+A|A1|If EUR/USD moves from 1.1000 to 1.1005, how many pips is that?|5 pips
+A|A1|What is a Pipette?|1/10th of a pip
+A|A1|The Spread is the difference between the:|Bid and Ask price
+A|A1|Which session typically has the highest liquidity for EUR/USD?|London/New York Overlap
+A|A1|What does OTC mean regarding Forex?|No central exchange; decentralized trading
+A|A1|What is the primary role of a Liquidity Provider?|To quote prices and facilitate trading volume
+A|A1|A Cross Pair does NOT contain which currency?|US Dollar
+A|A1|If you Buy 1 Standard Lot of USD/JPY, how many USD are you controlling?|$100,000
+A|A1|What is the quote currency in EUR/JPY?|JPY
+A|A1|What is the base currency in AUD/USD?|AUD
+A|A1|Which pair is nicknamed The Cable?|GBP/USD
+A|A1|Which pair is nicknamed The Fiber?|EUR/USD
+A|A1|Which pair is nicknamed The Loonie?|USD/CAD
+A|A1|Which pair is nicknamed The Kiwi?|NZD/USD
+A|A1|Which pair is nicknamed The Gopher?|USD/JPY
+A|A1|What is a Majors pair?|Pairs containing USD
+A|A1|What is a Minor or Cross pair?|Pairs without USD
+A|A1|What is an Exotic pair?|Major currency + currency from emerging economy
+A|A1|Exotic pairs typically have _____ spreads.|Wider/Higher
+A|A1|What is the standard settlement time for Spot Forex?|T+2
+A|A1|Which currency pair has the highest trading volume?|EUR/USD
+A|A1|Which currency is considered the world primary reserve currency?|USD
+A|A1|What is the pip value for USD/JPY?|0.01 - 2nd decimal
+A|A1|What is the pip value for EUR/USD?|0.0001 - 4th decimal
+A|A1|If EUR/USD moves from 1.1500 to 1.1501, it moved how many pips?|1
+A|A1|If USD/JPY moves from 110.00 to 110.50, it moved how many pips?|50
+A|A1|How many pipettes are in one pip?|10
+A|A1|What does Going Long mean?|Buying
+A|A1|What does Going Short mean?|Selling
+A|A1|In Forex you buy the _____ currency and sell the _____.|Base, Quote
+A|A1|If you sell EUR/USD you are hoping EUR _____ and USD _____.|Weakens, Strengthens
+A|A1|What is the Big Figure?|The main integer price e.g. 110 in 110.50
+A|A1|What is a Direct Quote?|Quote where USD is the base e.g. USD/JPY
+A|A1|What is an Indirect Quote?|Quote where USD is the quote e.g. EUR/USD
+A|A1|If the news says The Dollar is strong which pairs will likely fall?|EUR/USD, GBP/USD, AUD/USD
+A|A1|If risk sentiment is positive which currency often weakens?|JPY - Funding Currency
+A|A1|If risk sentiment is negative which currency often strengthens?|JPY or USD
+A|A1|What is a Funding Currency?|A currency with low interest rates used to buy higher yielding assets
+A|A1|What is a Carry Trade?|Borrowing low interest currency to buy high interest currency
+A|A1|Which central bank manages the EUR?|ECB - European Central Bank
+A|A1|Which central bank manages the USD?|Federal Reserve / The Fed
+A|A1|Which central bank manages the JPY?|Bank of Japan / BoJ
+A|A1|Which central bank manages the GBP?|Bank of England / BoE
+A|A1|Which central bank manages the CHF?|Swiss National Bank / SNB
+A|A1|Which central bank manages the AUD?|Reserve Bank of Australia / RBA
+A|A1|Which central bank manages the CAD?|Bank of Canada / BoC
+A|A1|Which central bank manages the NZD?|Reserve Bank of New Zealand / RBNZ
+A|A1|When the Fed raises rates USD typically:|Strengthens
+A|A1|Hawkish policy means:|Tightening / Higher Rates
+A|A1|Dovish policy means:|Easing / Lower Rates
+A|A2|An order to buy at a specific price or better is a:|Limit Order
+A|A2|A Buy Limit is placed _____ current price.|Below
+A|A2|A Sell Limit is placed _____ current price.|Above
+A|A2|A Buy Stop is placed _____ current price.|Above
+A|A2|A Sell Stop is placed _____ current price.|Below
+A|A2|A Buy Stop is used to trade a:|Breakout
+A|A2|A Sell Stop is used to trade a:|Breakdown
+A|A2|A Stop Loss order limits:|Loss
+A|A2|A Take Profit order locks in:|Profit
+A|A2|A Trailing Stop _____ automatically.|Moves with price
+A|A2|If price is 1.2000 and you set a Trailing Stop of 20 pips where is the stop?|1.1980
+A|A2|If price rises to 1.2050 where does the Trailing Stop move to?|1.2030
+A|A2|Does a Trailing Stop ever move backward against the trend?|No
+A|A2|What is an OCO order?|One Cancels the Other
+A|A2|GTC stands for:|Good Till Cancelled
+A|A2|Day Order expires at the end of the:|Trading Day
+A|A2|IOC stands for:|Immediate or Cancel
+A|A2|FOK stands for:|Fill or Kill
+A|A2|What is Slippage?|Execution at a different price
+A|A2|Slippage occurs due to:|Low liquidity / High volatility
+A|A2|Requote means:|Broker offers a new price
+A|A2|Market execution guarantees _____ but not price.|Entry
+A|A2|Instant execution guarantees _____ but not entry.|Price
+A|A2|What is Hedging?|Opening Long and Short on same pair
+A|A2|Netting means:|Closing opposite positions
+A|A2|If you are Long 1 lot and Sell 1 lot you are:|Flat
+A|A2|If you are Long 1 lot and Sell 0.5 lots you are:|Long 0.5
+A|A2|What is a Pending Order?|Order waiting for price
+A|A2|Unrealized P/L is also called:|Floating P/L
+A|A2|What is Swap Free account?|No overnight fees / Islamic Account
+A|A2|Brokers may widen spreads during:|News
+A|A2|What is Guaranteed Stop Loss?|Stop executed at exact price regardless of gaps
+A|A2|Does a Guaranteed Stop cost money?|Yes, usually a premium/wider spread
+A|A2|What is Negative Balance Protection?|You cannot lose more than deposit
+A|A2|Is Negative Balance Protection mandatory in the EU?|Yes
+A|A2|What is Margin Closeout?|Automatic closure when margin level hits limit
+A|A2|Margin is best defined as:|The collateral required to open a leveraged position
+A|A2|What happens if your Equity falls below the Required Margin?|Margin Call or Stop Out
+A|A2|Higher leverage results in _____ margin requirement.|Lower
+A|A2|Higher leverage results in _____ risk of ruin.|Higher
+A|A2|What is Free Margin?|Equity minus Used Margin
+A|A2|A Margin Call warns you that your account is:|Under-capitalized for open positions
+A|A2|If leverage is 1:50 what margin percentage is required?|2%
+A|A2|Stop Out Level is the point where:|Positions are automatically closed by the broker
+A|A2|If you have $1,000 and use 1:100 leverage what is your total buying power?|$100,000
+A|A2|Leverage of 1:500 means for every $1 you control:|$500
+A|A3|What are the 4 main trading sessions?|Sydney, Tokyo, London, New York
+A|A3|Which session opens the week?|Sydney/Wellington
+A|A3|Which session closes the week?|New York
+A|A3|What time does the market open on Sunday?|5 PM EST
+A|A3|What time does the market close on Friday?|5 PM EST
+A|A3|Which session has the highest volume?|London
+A|A3|Which session is the most volatile?|London/NY Overlap
+A|A3|When does the London/NY Overlap occur?|8 AM - 12 PM EST
+A|A3|The Asian Session typically sees:|Ranges / Lower volatility
+A|A3|What is the London Fix?|4 PM London time - Benchmark rates set
+A|A3|Who are Market Makers?|Banks/Brokers providing liquidity
+A|A3|What is the Interbank Market?|Network of banks trading currencies
+A|A3|Can retail traders access the Interbank market directly?|No
+A|A3|What is an ECN broker?|Electronic Communication Network
+A|A3|ECN brokers pass orders to:|Liquidity providers
+A|A3|Dealing Desk brokers are also called:|Market Makers
+A|A3|NDD stands for:|No Dealing Desk
+A|A3|STP stands for:|Straight Through Processing
+A|A3|STP brokers send orders directly to:|Liquidity Pools
+A|A3|What is a Prime Broker?|Bank providing liquidity to smaller brokers
+A|A3|High Frequency Trading relies on:|Speed / Algorithms
+A|A3|Dark Pools are:|Private exchanges
+A|A3|What is Market Depth?|Order book volume
+A|A3|Level 2 data shows:|Pending orders at different prices
+A|A3|Level 1 data shows:|Best Bid/Ask
+A|A3|Time and Sales shows:|Executed trades
+A|A3|What is a Tick?|Single price change
+A|A3|What is Sentiment Analysis?|Gauging market mood
+A|A3|Risk On means:|Investors buying riskier assets
+A|A3|Risk Off means:|Investors seeking safety
+A|A3|What is a Flight to Quality?|Moving capital to safe havens
+A|A3|Why does liquidity thin out during holidays?|Banks are closed
+A|A3|What is Volatility?|The speed and magnitude of price changes
+A|A3|High liquidity usually leads to _____ spreads.|Tighter / Lower
+A|A3|Why might a broker widen spreads?|Low liquidity or News events
+A|A3|What is a Gap in price?|A space on the chart where no trading occurred
+A|A3|Gaps usually happen when?|Over the weekend or during news
+A|A3|Who are the main participants in the Interbank Market?|Large banks and financial institutions
+A|A3|What is a Clearing House?|An intermediary that facilitates trade settlement
+A|A3|What is Counterparty Risk?|Risk that the other party defaults
+A|A3|Forex is _____ traded.|OTC
+A|A3|Stocks are traded on:|Centralized Exchanges
+A|A4|CFD stands for:|Contract For Difference
+A|A4|In a CFD do you own the asset?|No
+A|A4|CFDs allow:|Speculation on price movement
+A|A4|Futures are:|Standardized contracts to buy/sell later
+A|A4|Futures trade on:|Centralized Exchanges
+A|A4|What is the Expiration of a Future?|Date contract ends
+A|A4|What is Rollover in Futures?|Moving to next contract
+A|A4|What is Contango?|Future price > Spot price
+A|A4|What is Backwardation?|Spot price > Future price
+A|A4|What are Options?|Right but not obligation to buy/sell
+A|A4|A Call Option gives the right to:|Buy
+A|A4|A Put Option gives the right to:|Sell
+A|A4|Option buyers pay:|Premium
+A|A4|What is Strike Price?|Price option can be exercised
+A|A4|What is Implied Volatility?|Market expectation of future move
+A|A4|High IV means _____ Option Premiums.|High
+A|A4|ETF stands for:|Exchange Traded Fund
+A|A4|ETFs track:|Indices, Sectors, Commodities
+A|A4|What is an Index?|Basket of stocks
+A|A4|What does S&P 500 track?|Top 500 US companies
+A|A4|What does DOW Jones track?|30 large US companies
+A|A4|What does NASDAQ track?|Technology stocks
+A|A4|What does DAX track?|German stocks
+A|A4|What does FTSE track?|UK stocks
+A|A4|What does Nikkei track?|Japanese stocks
+A|A4|Commodities include:|Gold, Oil, Wheat
+A|A4|Hard Commodities are:|Mined / Gold, Silver
+A|A4|Soft Commodities are:|Agricultural / Coffee, Sugar
+A|A4|What is Spot Gold?|XAU/USD
+A|A4|What is WTI?|West Texas Intermediate - US Benchmark
+A|A4|What is Brent Crude?|North Sea Oil - Global Benchmark
+A|A4|Bonds are:|Debt instruments
+A|A4|Bond prices and yields are _____ related.|Inversely
+A|A4|What is Yield?|Return on investment
+A|A4|Cryptocurrency market is open:|24/7
+A|A4|Stablecoins are pegged to:|Fiat currencies like USD
+A|A4|Gold XAU is classified as a:|Commodity / Precious Metal
+A|A4|What is the Safe Haven status of JPY?|It tends to strengthen during market panic
+A|A4|In stock trading Short Selling involves:|Borrowing shares to sell them
+A|A4|What is a Dividend?|A payment to shareholders from company profits
+A|A4|If you are Short a stock during Ex-Dividend date you:|Pay the dividend
+A|A4|The VIX index measures:|S&P 500 Volatility / Fear Index
+A|A4|Safe Haven assets include:|Gold, JPY, CHF, USD, Treasuries
+A|A4|What is an IPO?|Initial Public Offering
+A|A4|What is Short Selling?|Selling an asset you don't own
+A|A4|High Volatility equals _____ Risk and _____ Opportunity.|Higher, Higher
+A|A4|Why do safe havens rise in crisis?|Capital flight to safety
+B|B1|A Line Chart connects:|Closing prices
+B|B1|A Bar Chart shows:|Open, High, Low, Close
+B|B1|A Candlestick Chart shows:|OHLC with body/wicks
+B|B1|The Body of a candle represents:|Range between Open and Close
+B|B1|The Wick or Shadow represents:|Highs and Lows
+B|B1|A Bullish candle has Close _____ Open.|Above
+B|B1|A Bearish candle has Close _____ Open.|Below
+B|B1|What is a Doji?|Open = Close
+B|B1|What is a Long-Legged Doji?|Indecision with volatility
+B|B1|What is a Dragonfly Doji?|Support found, no upper wick
+B|B1|What is a Gravestone Doji?|Resistance found, no lower wick
+B|B1|What is a Marubozu?|No wicks, strong momentum
+B|B1|What is a Spinning Top?|Small body, long wicks, indecision
+B|B1|Hammer appears at:|Bottoms
+B|B1|Hanging Man appears at:|Tops
+B|B1|Inverted Hammer appears at:|Bottoms
+B|B1|Shooting Star appears at:|Tops
+B|B1|A Bullish Engulfing pattern requires:|Small bear, Big bull candle
+B|B1|A Bearish Engulfing pattern requires:|Small bull, Big bear candle
+B|B1|Tweezer Tops have:|Same highs
+B|B1|Tweezer Bottoms have:|Same lows
+B|B1|Morning Star is a _____ pattern.|Bullish Reversal
+B|B1|Evening Star is a _____ pattern.|Bearish Reversal
+B|B1|Three White Soldiers signals:|Strong bullish trend
+B|B1|Three Black Crows signals:|Strong bearish trend
+B|B1|Dark Cloud Cover is:|Bearish Reversal
+B|B1|Piercing Line is:|Bullish Reversal
+B|B1|Inside Bar indicates:|Consolidation
+B|B1|Outside Bar indicates:|Volatility expansion
+B|B1|What is Support?|Floor where buying exceeds selling
+B|B1|What is Resistance?|Ceiling where selling exceeds buying
+B|B1|Support breaking becomes:|Resistance
+B|B1|Resistance breaking becomes:|Support
+B|B1|What is a Psychological Level?|Round numbers like 1.2000
+B|B1|Why are round numbers important?|Orders cluster there
+B|B1|What is a Trend Line?|Diagonal support/resistance
+B|B1|A valid trend line needs _____ touches.|Minimum 2
+B|B1|More touches on a trend line makes it:|Stronger
+B|B1|What is a Channel?|Parallel trend lines
+B|B1|What is an Ascending Channel?|Higher highs, higher lows, parallel
+B|B1|What is a Descending Channel?|Lower highs, lower lows, parallel
+B|B1|Wedge patterns differ from channels because:|They narrow
+B|B1|Rising Wedge is:|Bearish
+B|B1|Falling Wedge is:|Bullish
+B|B1|What is a Breakout?|Price closing beyond level
+B|B1|What is a Fakeout?|False breakout
+B|B1|How to confirm a breakout?|Close candle beyond level
+B|B1|What is Retest?|Price coming back to broken level
+B|B2|Moving Averages smooth out:|Price action
+B|B2|SMA stands for:|Simple Moving Average
+B|B2|EMA stands for:|Exponential Moving Average
+B|B2|EMA reacts _____ than SMA.|Faster
+B|B2|SMA is better for:|Long term trend
+B|B2|EMA is better for:|Recent price reaction
+B|B2|What is a Crossover?|Two MAs intersecting
+B|B2|Golden Cross is:|50 MA crosses above 200 MA
+B|B2|Death Cross is:|50 MA crosses below 200 MA
+B|B2|RSI is a _____ oscillator.|Momentum
+B|B2|RSI range is:|0 to 100
+B|B2|RSI Overbought is:|Above 70
+B|B2|RSI Oversold is:|Below 30
+B|B2|What is RSI Divergence?|Price and RSI disagree
+B|B2|Bullish Divergence: Price Lower Low, RSI:|Higher Low
+B|B2|Bearish Divergence: Price Higher High, RSI:|Lower High
+B|B2|Divergence signals:|Weakening momentum
+B|B2|MACD stands for:|Moving Average Convergence Divergence
+B|B2|MACD has _____ components.|3 - MACD line, Signal, Histogram
+B|B2|MACD Signal Line is a _____ of MACD line.|Moving Average
+B|B2|MACD Histogram measures:|Distance between MACD and Signal
+B|B2|MACD Zero line crossover indicates:|Trend change
+B|B2|Stochastic Oscillator measures:|Closing price relative to range
+B|B2|Stochastic has _____ lines.|2 - %K and %D
+B|B2|Stochastic Overbought is:|Above 80
+B|B2|Stochastic Oversold is:|Below 20
+B|B2|Bollinger Bands consist of:|Middle MA, Upper Band, Lower Band
+B|B2|Bollinger Bands expand with:|Volatility
+B|B2|Bollinger Bands contract with:|Low volatility / Squeeze
+B|B2|Bollinger Squeeze signals:|Impending breakout
+B|B2|What is ATR?|Average True Range
+B|B2|ATR measures:|Volatility
+B|B2|High ATR means:|High volatility
+B|B2|Low ATR means:|Low volatility
+B|B2|How to use ATR for Stop Loss?|ATR * Multiplier
+B|B2|ADX stands for:|Average Directional Index
+B|B2|ADX measures:|Trend Strength
+B|B2|ADX value above 25 indicates:|Strong Trend
+B|B2|ADX value below 20 indicates:|Weak/No Trend
+B|B2|ADX does not show:|Trend Direction
+B|B2|Parabolic SAR is used for:|Trailing Stops
+B|B2|Parabolic SAR dots are below price in:|Uptrend
+B|B2|Parabolic SAR dots are above price in:|Downtrend
+B|B2|Ichimoku Cloud consists of _____ lines.|5
+B|B2|What is the Kumo?|The Cloud
+B|B2|Price above Cloud indicates:|Bullish
+B|B2|Price below Cloud indicates:|Bearish
+B|B2|What is VWAP?|Volume Weighted Average Price
+B|B2|VWAP is used by:|Institutions
+B|B3|Patterns are categorized as _____ or Reversal.|Continuation
+B|B3|Double Top looks like a:|M
+B|B3|Double Bottom looks like a:|W
+B|B3|Head and Shoulders has _____ parts.|4 - Left Shoulder, Head, Right Shoulder, Neckline
+B|B3|Inverse Head and Shoulders is:|Bullish
+B|B3|Measured Move equals the:|Pattern height
+B|B3|Symmetrical Triangle is a _____ pattern.|Continuation / Neutral
+B|B3|Ascending Triangle has a flat:|Top / Resistance
+B|B3|Descending Triangle has a flat:|Bottom / Support
+B|B3|Bullish Flag slopes:|Downwards
+B|B3|Bearish Flag slopes:|Upwards
+B|B3|Pennant is similar to a:|Symmetrical Triangle
+B|B3|Cup and Handle is:|Bullish Continuation
+B|B3|Rounding Bottom is:|Bullish Reversal
+B|B3|Diamond Top is:|Bearish Reversal
+B|B3|Dow Theory Phase 1 is:|Accumulation
+B|B3|Dow Theory Phase 2 is:|Public Participation
+B|B3|Dow Theory Phase 3 is:|Distribution
+B|B3|Elliott Wave Theory has _____ waves in motive phase.|5
+B|B3|Elliott Wave Theory has _____ waves in corrective phase.|3
+B|B3|Waves 1, 3, 5 are:|Impulse
+B|B3|Waves 2, 4 are:|Corrective
+B|B3|Wave 3 is typically the:|Longest
+B|B3|Fibonacci Ratios used in trading are:|38.2%, 50%, 61.8%
+B|B3|Golden Ratio is:|1.618 or 0.618
+B|B3|Fibonacci Retracement identifies:|Pullback levels
+B|B3|Fibonacci Extension identifies:|Profit targets
+B|B3|Harmonic Patterns use:|Fibonacci geometry
+B|B3|Pivot Points calculate:|Support/Resistance
+B|B3|Standard Pivot formula uses:|High, Low, Close
+B|B3|Camarilla Pivots are used for:|Scalping
+B|B3|Trend is your:|Friend
+B|B3|Higher Timeframe trend is:|More reliable
+B|B3|Wyckoff Method analyzes:|Volume and Price Spread
+B|B3|Wyckoff Accumulation is:|Smart money buying
+B|B3|Wyckoff Distribution is:|Smart money selling
+B|B3|An Uptrend is defined by:|Higher Highs and Higher Lows
+B|B3|A Downtrend is defined by:|Lower Highs and Lower Lows
+B|B3|Dow Theory suggests trends have three phases:|Accumulation, Public Participation, Distribution
+B|B3|In Dow Theory what confirms a trend?|Volume
+B|B3|A Pullback in an uptrend is also called a:|Correction / Retracement
+B|B3|A False Breakout or Fakeout is when:|Price breaks a level but quickly reverses
+B|B3|Trend Lines are drawn by connecting:|Lows in an uptrend, Highs in a downtrend
+B|B3|What does Role Reversal mean?|Support becomes Resistance, or vice versa
+B|B3|What is Consolidation?|Price moving in a tight range
+B|B3|A Trend is valid until:|It breaks its structure
+B|B4|Volume confirms the _____ of a trend.|Strength
+B|B4|Up day + High Volume equals:|Strong demand
+B|B4|Down day + High Volume equals:|Strong supply
+B|B4|Up day + Low Volume equals:|Weak demand
+B|B4|Down day + Low Volume equals:|Weak supply / No selling pressure
+B|B4|What is OBV?|On Balance Volume
+B|B4|OBV rises when price:|Closes up
+B|B4|OBV Divergence signals:|Reversal
+B|B4|MFI stands for:|Money Flow Index
+B|B4|MFI is a _____ indicator.|Volume based RSI
+B|B4|Volume Profile shows:|Volume at specific price
+B|B4|POC stands for:|Point of Control
+B|B4|POC is the price with:|Highest volume
+B|B4|High Volume Node indicates:|Consolidation / Acceptance
+B|B4|Low Volume Node indicates:|Rejection / Fast moves
+B|B4|Delta is:|Buyers minus Sellers
+B|B4|Positive Delta indicates:|Aggressive Buyers
+B|B4|Negative Delta indicates:|Aggressive Sellers
+B|B4|Order Block is a:|Bank order zone
+B|B4|Fair Value Gap is an:|Imbalance
+B|B4|Price tends to _____ FVGs.|Fill / Return to
+B|B4|VSA stands for:|Volume Spread Analysis
+B|B4|VSA analyzes:|Spread, Volume, Close
+B|B4|Stopping Volume is:|High volume stopping a move
+B|B4|No Demand is:|Low volume up bar
+B|B4|No Supply is:|Low volume down bar
+B|B4|Tick Volume is:|Number of ticks
+B|B4|Is Tick Volume accurate?|Proportional, not exact
+B|B4|Volume divergence is a _____ signal.|Leading
+B|B4|Effort vs Result is a key concept in:|Wyckoff / VSA
+B|B4|High Effort Volume + Low Result Price equals:|Weakness / Reversal
+B|B4|Climactic Volume occurs at:|Ends of trends
+B|B4|Blow-off Top is:|Vertical rise with huge volume
+B|B4|Selling Climax is:|Panic selling at bottom
+B|B4|Churn is:|High volume, little price move
+B|B4|Churn indicates:|Supply equals Demand / Reversal
+B|B4|Iceberg Order is:|Hidden large order
+B|B4|Level 2 shows:|Market Depth
+B|B4|DOM stands for:|Depth of Market
+B|B4|Tape Reading is analyzing:|Time and Sales
+B|B4|Sweeps are:|Market orders eating liquidity
+B|B4|Price Action trading relies on:|Pure price movement without lagging indicators
+B|B4|An Inside Bar indicates:|Consolidation / Coiling
+B|B4|An Outside Bar indicates:|Volatility expansion / Engulfing
+B|B4|Oscillators work best in:|Ranging Markets
+B|B4|Trend Following indicators work best in:|Trending Markets
+B|B4|Mixing indicators of the same type is:|Redundant
+B|B4|Multi-Timeframe Analysis helps identify:|The larger trend
+B|B4|Indicator Lag exists because indicators use:|Past data
+B|B4|Leading indicators predict. Lagging indicators:|Confirm / Follow
+B|B4|RSI is a _____ indicator.|Leading / Oscillating
+B|B4|Moving Average is a _____ indicator.|Lagging
+C|C1|Risk 2% of $10,000 = ?|$200
+C|C1|Risk 1% of $50,000 = ?|$500
+C|C1|You risk $100. Stop loss is 50 pips. Value per pip?|$2
+C|C1|You risk $200. Stop loss is 20 pips. Value per pip?|$10
+C|C1|Account $5,000. Risk 2%. Stop 25 pips. Lot Size?|0.04 Lots
+C|C1|Account $2,000. Risk 1%. Stop 10 pips. Lot Size?|0.02 Lots
+C|C1|If you risk $1 per pip and price moves 30 pips against you, you lose:|$30
+C|C1|To risk $500 with a 100 pip stop you need value per pip of:|$5
+C|C1|Standard Lot value per pip is roughly:|$10
+C|C1|Micro Lot value per pip is roughly:|$0.10
+C|C1|Account $10,000. Risk 1%. Stop Loss 50 pips. Lot Size?|0.02 Lots
+C|C1|Account $5,000. Risk 2%. Stop Loss 20 pips. Lot Size?|0.05 Lots
+C|C1|Account $2,000. Risk 1%. Stop Loss 100 pips. Lot Size?|0.01 Lots
+C|C1|Risk $100. Stop 25 pips. Value per pip?|$4
+C|C1|Risk $500. Stop 100 pips. Value per pip?|$5
+C|C1|Risk $250. Stop 10 pips. Value per pip?|$25
+C|C1|The 2% Rule limits your _____ per trade.|Financial Loss
+C|C1|Fixed Fractional Position Sizing adjusts lot size based on:|Account Equity
+C|C1|Position Size should decrease if:|Account size decreases or Volatility increases
+C|C1|Position Size should be determined _____ entry.|Before
+C|C2|Risk $100 to make $200. R:R is?|1:2
+C|C2|Risk $50 to make $150. R:R is?|1:3
+C|C2|With 1:2 R:R you can lose about ___% of trades and still break even.|33%
+C|C2|With 1:1 R:R you need a win rate above:|50%
+C|C2|A 1:3 R:R requires Win Rate higher than _____ to be profitable.|25%
+C|C2|High R:R allows for _____ win rates.|Lower
+C|C2|Low R:R requires _____ win rates.|Higher
+C|C2|Risking $500 to make $100 is generally considered:|Poor / High Risk
+C|C2|Scaling out of a trade improves _____ R:R realization.|Average
+C|C2|Trailing stops help lock in:|Profit / Positive R:R
+C|C2|Risking $200 to make $600 is a R:R of:|1:3
+C|C2|A Stop Loss is used to:|Limit potential loss
+C|C2|Why is high leverage dangerous?|Amplifies losses quickly
+C|C2|Positive Expectancy means the system is _____ over time.|Profitable
+C|C2|Correlated positions e.g. Long EURUSD and Long GBPUSD _____ risk.|Double
+C|C3|Account loses 10%. Recovery gain needed?|11.1%
+C|C3|Account loses 20%. Recovery gain needed?|25%
+C|C3|Account loses 30%. Recovery gain needed?|42.8%
+C|C3|Account loses 40%. Recovery gain needed?|66.7%
+C|C3|Account loses 50%. Recovery gain needed?|100%
+C|C3|Account loses 60%. Recovery gain needed?|150%
+C|C3|Account loses 70%. Recovery gain needed?|233%
+C|C3|Account loses 80%. Recovery gain needed?|400%
+C|C3|Account loses 90%. Recovery gain needed?|900%
+C|C3|The deeper the drawdown the _____ the recovery.|Harder
+C|C3|Risk of Ruin calculates the probability of:|Losing all capital
+C|C3|A Drawdown is measured from:|Peak to Trough
+C|C3|A trader who risks 10% per trade has _____ risk of ruin than one risking 1%.|Higher
+C|C3|Controlling drawdown is crucial for:|Psychological survival
+C|C3|A Martingale strategy increases position size after a:|Loss
+C|C3|Risking 2% per trade how many consecutive losses to lose 50%?|Approx 34
+C|C3|Risking 5% per trade how many consecutive losses to lose 50%?|Approx 14
+C|C3|Risking 10% per trade how many consecutive losses to lose 50%?|Approx 7
+C|C3|What is Equity Curve?|A graph of account value over time
+C|C3|A Flat equity curve indicates:|No profit/no loss or inactivity
+C|C3|Drawdown measures the _____ from peak to trough.|Decline
+C|C3|If you lose 50% of your account you need a _____ gain to recover.|100%
+C|C3|What is Drawdown?|The peak-to-trough decline in account equity
+C|C3|Limiting drawdown preserves:|Mental capital
+C|C3|How to reduce Max Drawdown?|Lower position size / Hedge
+C|C3|Diversification reduces:|Unsystematic risk / Drawdown
+C|C3|High volatility environment requires _____ position size.|Smaller
+C|C3|Low volatility environment allows _____ position size.|Larger
+C|C3|VAR Value at Risk estimates:|Potential loss over timeframe
+C|C3|Stress Testing simulates:|Crisis scenarios
+C|C4|Win Rate 50%. Avg Win $100. Avg Loss $50. Expectancy?|+$25
+C|C4|Win Rate 40%. Avg Win $100. Avg Loss $50. Expectancy?|+$10
+C|C4|Win Rate 60%. Avg Win $50. Avg Loss $100. Expectancy?|-$10
+C|C4|Win Rate 30%. Avg Win $200. Avg Loss $50. Expectancy?|+$25
+C|C4|Win Rate 50%. Avg Win $50. Avg Loss $50. Expectancy?|$0 / Break even
+C|C4|Win Rate 60%. Avg Win $100. Avg Loss $50. Expectancy?|+$30
+C|C4|Win Rate 70%. Avg Win $50. Avg Loss $100. Expectancy?|-$5
+C|C4|Expectancy calculates the _____ value of a trade.|Average
+C|C4|A positive expectancy system is _____ over many trades.|Profitable
+C|C4|Win Rate is less important than:|Expectancy
+C|C4|To calculate Expectancy:|(Win% * Avg Win) - (Loss% * Avg Loss)
+C|C4|If Expectancy is Negative you should:|Stop trading / Fix system
+C|C4|Sample size matters. 10 trades is _____ to determine expectancy.|Too small
+C|C4|Law of Large Numbers states results converge to _____ over time.|Expectancy
+C|C4|In the short term results are:|Random / Variance
+C|C4|Variance measures:|Dispersion of results
+C|C4|Standard Deviation is the _____ of Variance.|Square root
+C|C4|1 Standard Deviation covers _____ of data.|68%
+C|C4|2 Standard Deviations cover _____ of data.|95%
+C|C4|Tail Risk is found in the:|Extreme ends of distribution
+C|C4|Market returns are NOT normally distributed because of:|Fat Tails
+C|C4|Fat Tails mean extreme events happen:|More often than predicted
+C|C4|Independent events means past results _____ future results.|Do not affect
+C|C4|Gambler's Fallacy is believing a coin is:|Due for a side
+C|C4|Monte Carlo Simulation tests:|Random sequences of trades
+C|C4|Monte Carlo helps estimate:|Risk of Ruin / Drawdown potential
+C|C4|Risk of Ruin is the probability of:|Losing all capital
+C|C4|Positive Expectancy guarantees profit?|No, execution risk exists
+C|C4|Compounding returns _____ volatility.|Amplifies
+C|C4|Kelly Criterion maximizes:|Geometric growth
+C|C5|Correlation Risk means:|Positions moving in the same direction
+C|C5|Long EURUSD and Long GBPUSD is an example of:|Correlated Risk
+C|C5|Diversification lowers:|Unsystematic Risk
+C|C5|Hedging involves:|Opening opposing positions
+C|C5|Perfect correlation coefficient is:|+1
+C|C5|Perfect negative correlation is:|-1
+C|C5|Sharpe Ratio measures:|Return per unit of risk
+C|C5|Kelly Criterion helps determine:|Optimal position sizing
+C|C5|Beta measures volatility relative to the:|Market
+C|C5|Alpha measures performance relative to:|A benchmark
+C|C5|Sharpe Ratio = (Return - Risk Free Rate) /:|Standard Deviation
+C|C5|High Sharpe Ratio indicates:|High reward for risk
+C|C5|Sortino Ratio penalizes only:|Downside Volatility
+C|C5|Profit Factor = Gross Profit /:|Gross Loss
+C|C5|Profit Factor > 1.0 indicates:|Profitable system
+C|C5|Payoff Ratio = Average Win /:|Average Loss
+C|C5|Edge is defined as:|Statistical advantage
+C|C5|Beta > 1 means asset is _____ volatile than market.|More
+C|C5|Beta < 1 means asset is _____ volatile than market.|Less
+C|C5|Correlation Coefficient ranges from:|-1 to +1
+C|C5|Fixed Fractional Sizing risks _____ of equity.|Percentage
+C|C5|Kelly Criterion formula uses Win Rate and:|Win/Loss Ratio
+C|C5|Full Kelly is often too:|Volatile / Risky
+C|C5|Half Kelly or Quarter Kelly is:|Safer
+C|C5|Martingale doubles size after:|Loss
+C|C5|Anti-Martingale doubles size after:|Win
+C|C5|Martingale is:|High Risk
+C|C5|Pyramiding adds to _____ positions.|Winning
+C|C5|Scaling Out reduces:|Open risk
+C|C5|Scaling In increases:|Open risk / Average price
+C|C5|Hedging reduces:|Net exposure
+C|C5|Pairs Trading hedges by going Long and Short on:|Correlated assets
+C|C5|Arbitrage exploits:|Price discrepancies
+C|C5|Cost of Trading includes Spread, Commission, and:|Slippage
+C|C5|Value at Risk estimates:|Potential loss over a specific timeframe
+C|C5|The Kelly formula requires:|Win rate and Win/Loss ratio
+C|C5|Drawdown is not the same as:|Loss
+C|C5|Tail Risk is the risk of:|Rare, extreme events
+C|C5|Black Swan events are:|Unpredictable, high impact
+C|C5|How to prepare for Black Swans?|Position sizing / Hedging
+C|C5|Compounding works best with:|Consistent risk management
+C|C5|Anti-Martingale is safer than Martingale?|Yes
+C|C5|Fixed Ratio position sizing is based on:|Accumulated profit
+C|C5|Why do traders fail?|Lack of discipline / Over-leverage
+C|C5|What percent of traders are profitable long term?|Estimated 10-20%
+C|C5|The 90-90-90 rule states:|90% of traders lose 90% of money in 90 days
+C|C5|Correlation Risk in a portfolio means:|Assets moving together, failing to diversify
+D|D1|Confirmation Bias is seeking:|Information that agrees with you
+D|D1|Disposition Effect is the tendency to:|Cut winners short, let losers run
+D|D1|Loss Aversion means pain of loss is _____ joy of gain.|Stronger than
+D|D1|Endowment Effect is valuing assets you own:|Higher
+D|D1|Sunk Cost Fallacy is holding a loser because of:|Past investment
+D|D1|Recency Bias is weighing _____ events too heavily.|Recent
+D|D1|Anchoring Bias is fixing on:|A specific price/number
+D|D1|Herd Mentality is following:|The crowd
+D|D1|Overconfidence Bias leads to:|Underestimating risk
+D|D1|Hindsight Bias makes past events seem:|Predictable
+D|D1|Availability Heuristic relies on:|Immediate examples / Memory
+D|D1|Framing Effect means decisions change based on:|How info is presented
+D|D1|Self-Serving Bias attributes success to:|Skill, failure to luck
+D|D1|Outcome Bias judges decision based on:|Result not process
+D|D1|Status Quo Bias prefers:|Doing nothing / Current state
+D|D1|Mental Accounting treats money:|Differently based on source
+D|D1|House Money effect leads to:|Higher risk taking with profits
+D|D1|Gambler's Fallacy is believing:|Randomness corrects itself
+D|D1|Hot Hand Fallacy is believing:|Winning streaks continue
+D|D1|Optimism Bias overestimates:|Positive outcomes
+D|D1|Narrative Fallacy creates:|Stories to explain random events
+D|D1|Illusion of Control is believing you:|Control random outcomes
+D|D1|Survivorship Bias ignores:|Failed systems/traders
+D|D1|Bandwagon Effect is another name for:|Herd Mentality
+D|D1|Negativity Bias focuses heavily on:|Negative information
+D|D1|Planning Fallacy underestimates:|Time/Cost/Risk
+D|D1|Affect Heuristic relies on:|Feelings/Emotion
+D|D1|Authority Bias trusts:|Authority figures
+D|D1|Social Proof is relying on:|Others' actions
+D|D1|Scarcity Bias values things that are:|Rare/Limited
+D|D1|FOMO is driven by:|Scarcity / Social Proof
+D|D1|Zeigarnik Effect remembers:|Unfinished tasks
+D|D1|Paradox of Choice means too many options leads to:|Anxiety/Inaction
+D|D1|Decision Fatigue lowers:|Willpower/Decision quality
+D|D1|Cognitive Dissonance is conflict between:|Beliefs and Actions
+D|D1|FOMO triggers:|Impulsive entries
+D|D1|Fear of Loss triggers:|Hesitation / Moving stops
+D|D1|Fear of Being Wrong triggers:|Not taking stops
+D|D1|Fear of Missing Profit triggers:|Closing winners too early
+D|D1|The primary enemy of a trader is often:|Themselves / Emotions
+D|D2|FOMO stands for:|Fear Of Missing Out
+D|D2|Revenge Trading is:|Trading aggressively to recover losses
+D|D2|Tilt is an emotional state of:|Frustration and loss of control
+D|D2|How to handle Tilt?|Stop trading / Walk away
+D|D2|The best cure for emotional trading is:|Having a strict plan
+D|D2|Analysis Paralysis is:|Over-analyzing and failing to act
+D|D2|Burnout is caused by:|Over-trading and stress
+D|D2|Checking charts constantly leads to:|Emotional volatility
+D|D2|A Trading Journal helps identify:|Emotional patterns and errors
+D|D2|Mental Capital is as important as:|Financial Capital
+D|D2|What is Revenge Trading?|Trading aggressively to recover losses
+D|D2|What is FOMO?|Fear Of Missing Out
+D|D2|Tilt is caused by:|Emotional distress or fatigue
+D|D2|Should you trade during major news if you are a beginner?|No
+D|D2|Why is Greed dangerous?|Leads to over-leveraging or holding too long
+D|D2|Why is Fear dangerous?|Leads to hesitation or cutting winners early
+D|D2|How to combat Fear?|Education and Backtesting
+D|D2|How to combat Greed?|Strict Risk Management rules
+D|D2|What is Mental Capital?|Your emotional energy / focus
+D|D2|Losing Mental Capital leads to:|Burnout
+D|D3|A Trading Plan should be:|Written and specific
+D|D3|A Trading Journal should record:|Trades, Emotions, Logic
+D|D3|Pre-market analysis should be done:|Before market opens
+D|D3|Post-market review should be done:|After market closes
+D|D3|Checklist trading ensures:|Consistency
+D|D3|A Watchlist filters:|Opportunities
+D|D3|Risk parameters should be set:|Before the trade
+D|D3|Backtesting validates:|Strategy logic
+D|D3|Forward Testing validates:|Real-time execution
+D|D3|Screen time builds:|Pattern recognition
+D|D3|Overtrading is a result of:|Boredom / Greed
+D|D3|Undertrading is a result of:|Fear
+D|D3|A Stop Trading rule limits:|Daily/Weekly loss
+D|D3|Taking breaks resets:|Mental focus
+D|D3|Physical health affects:|Cognitive function
+D|D3|Sleep deprivation impairs:|Risk assessment
+D|D3|Exercise reduces:|Stress
+D|D3|Meditation improves:|Focus / Emotional control
+D|D3|Process Goals focus on:|Execution
+D|D3|Outcome Goals focus on:|Money / P/L
+D|D3|Professional traders prioritize _____ goals.|Process
+D|D3|Edge comes from:|Discipline + Strategy
+D|D3|A Setup is the:|Reason to look at chart
+D|D3|A Trigger is the:|Action signal
+D|D3|Patience is waiting for:|The setup
+D|D3|Discipline is executing:|The plan
+D|D3|Routine combats:|Impulsiveness
+D|D3|Tilt is a state of:|Emotional instability
+D|D3|Handling Tilt requires:|Stopping trading
+D|D3|Risk Management rules should be:|Non-negotiable
+D|D3|Setting daily loss limits prevents:|Blowout days
+D|D3|A professional trader focuses on _____ rather than money.|Process
+D|D3|A Trading Journal should include:|Entry, Exit, Emotions, and Reasoning
+D|D3|How should a professional handle a large unexpected profit?|Stick to the plan, don't get overconfident
+D|D4|A Discretionary Trader uses:|Judgment
+D|D4|A Systematic Trader uses:|Rules
+D|D4|Curve Fitting is:|Optimizing a strategy too much for past data
+D|D4|A robust system works in:|Different market conditions
+D|D4|Whipsaw occurs in:|Ranging / Choppy markets
+D|D4|A Stop Loss is part of:|The System / Risk Management
+D|D4|Changing rules mid-trade is:|Unprofessional
+D|D4|Edge is defined as:|A statistical advantage
+D|D4|If a system stops working you should:|Stop trading and review
+D|D4|Pyramiding means:|Adding to winning positions
+D|D4|What is Proprietary Trading?|Trading a firm's capital
+D|D4|In Prop trading what is a Drawdown Limit?|Max allowed account loss
+D|D4|Breaking the Drawdown Limit results in:|Account breach / Loss of funding
+D|D4|The Weekend Effect refers to:|Gaps upon market open
+D|D4|Should you hold trades over the weekend?|Usually no, due to gap risk
+D|D4|What is a Journal Audit?|Reviewing past trades to find errors
+D|D4|Signal Services often create dependency. True or False?|True
+D|D4|The best way to learn trading is:|Self-study and practice
+D|D4|Risk of Ruin is the probability of:|Losing all trading capital
+D|D4|Professional traders treat trading as a:|Business
+D|D4|Herd Mentality is:|Following what the crowd is doing
+D|D4|Loss Aversion causes traders to:|Hold losers too long / Cut winners too short
+D|D4|A Checklist helps ensure:|Consistency
+D|D4|How much capital should a beginner start with?|Money they can afford to lose
+D|D4|Changing your Stop Loss mid-trade to give it room is usually:|Bad discipline
+D|D4|The best mindset for a drawdown is:|Conservative / Defensive
+D|D4|Copy Trading carries risks because:|You don't understand the strategy
+D|D4|If a trade hits your Take Profit you should:|Close it as planned
+D|D4|The goal of Level 1 is:|Survival and Knowledge
+D|D5|Insider Trading is:|Illegal trading on private information
+D|D5|Churning is:|Excessive trading to generate commissions
+D|D5|A Ponzi Scheme pays old investors with:|New investor money
+D|D5|Signal Selling without a track record is:|Unethical
+D|D5|Guarantees of profit in trading are:|Red flags / Scams
+D|D5|A professional keeps their _____ updated.|Knowledge
+D|D5|Accepting responsibility for losses is:|Essential
+D|D5|Blaming the broker/market is:|Amateur behavior
+D|D5|Trading with money you can't afford to lose leads to:|Poor decisions
+D|D5|The Golden Rule of trading is:|Cut losses short, let profits run
+D|D5|Front Running is trading _____ a client.|Ahead of
+D|D5|Pump and Dump is:|Hyping asset to sell high
+D|D5|KYC stands for:|Know Your Customer
+D|D5|AML stands for:|Anti-Money Laundering
+D|D5|Brokers must verify:|Identity
+D|D5|Segregated Accounts protect:|Client funds
+D|D5|Conflict of Interest must be:|Disclosed
+D|D5|Market Manipulation is:|Illegal
+D|D5|Spoofing is placing orders to:|Fake demand/supply
+D|D5|Layering is a form of:|Spoofing
+D|D5|Wash Trading is buying/selling to create:|Fake volume
+D|D5|Signal Sellers often lack:|Track record / Regulation
+D|D5|Unregistered Brokers are:|High risk
+D|D5|Fiduciary Duty is:|Acting in client's best interest
+D|D5|Guaranteed Returns in trading is a:|Red flag / Scam
+D|D5|High Returns with No Risk is a:|Fraud
+D|D5|What is Market Manipulation?|Artificially influencing prices through deceptive practices
+D|D5|Prop Firm provides:|Capital
+D|D5|Prop Firm Challenge tests:|Skill/Consistency
+D|D5|Max Drawdown limit in Props protects:|Firm capital
+D|D5|Execution Risk is the risk of:|Not getting filled
+D|D5|Operational Risk includes:|Tech failure / Internet
+D|D5|Model Risk is risk of:|Strategy failure
+D|D5|Regime Change affects:|Strategy validity
+D|D5|Overfitting leads to:|Poor future performance
+D|D5|Alpha Decay is the:|Loss of edge over time
+D|D5|Black Swan events are:|Unpredictable, High Impact
+D|D5|Tail Risk Hedging uses:|Options / Inverse positions
+D|D5|Short Squeeze forces _____ to cover.|Short sellers
+D|D5|Institutional traders avoid:|Predictable stop losses
+D|D5|Retail traders often trade:|Emotionally
+D|D5|Order Flow trading tracks:|Buy/Sell pressure
+D|D5|Toxic Order Flow is:|Informed flow / Adverse selection
+D|D5|Information Asymmetry is when:|One party knows more
+D|D5|Agency Trading acts on behalf of:|Client
+D|D5|Principal Trading is trading:|Own capitalA|A5|What is technical analysis?|The study of market action through charts to forecast price direction
+A|A5|The first core assumption of TA is:|Market action discounts everything
+A|A5|The second core assumption of TA is:|Prices move in trends
+A|A5|The third core assumption of TA is:|History repeats itself
+A|A5|TA focuses on WHAT is happening rather than:|WHY it is happening
+A|A5|TA studies primarily:|Price and volume data on charts
+A|A5|Fundamental Analysis studies:|Financial statements, earnings, economic data
+A|A5|TA answers the question:|When to trade
+A|A5|FA answers the question:|What to trade
+A|A5|Can TA predict the future with certainty?|No — it identifies probabilities
+A|A5|TA can be applied to:|Any market with price data
+A|A5|The main criticism of TA is:|It may be self-fulfilling
+A|A5|The art of TA refers to:|Interpretation and judgment when signals conflict
+A|A5|The science of TA refers to:|Rules, patterns, and indicator mathematics
+A|A5|Who is considered the father of technical analysis?|Charles Dow
+A|A5|Charles Dow co-founded:|Dow Jones and Company
+A|A5|Dow Theory was published through editorials in:|The Wall Street Journal
+A|A5|TA assumes that price reflects:|All known information and expectations
+A|A5|If prices move in trends, a trend will persist until:|A clear reversal signal occurs
+A|A5|History repeats in markets because:|Human psychology does not change
+A|A5|TA is used across all these markets:|Forex, stocks, commodities, crypto, bonds
+A|A5|A technical analyst primarily reads:|Charts
+A|A5|Self-fulfilling prophecy in TA means:|Patterns work because many traders watch them
+A|A5|TA is more useful for:|Timing entries and exits
+A|A5|FA is more useful for:|Determining intrinsic value
+A|A5|A technician believes price is:|The ultimate indicator
+A|A5|The EMH argues that TA should not work because:|Past prices are already reflected in current price
+A|A5|Technical analysts counter EMH by pointing to:|Persistent trends and behavioral biases
+A|A5|TA works best when combined with:|Risk management
+A|A5|The most important tool in TA is:|The price chart
+A|A6|EMH stands for:|Efficient Market Hypothesis
+A|A6|EMH states that asset prices reflect:|All available information
+A|A6|The three forms of EMH are:|Weak, Semi-Strong, Strong
+A|A6|Weak Form EMH says prices reflect:|All past price and volume data
+A|A6|Semi-Strong Form EMH says prices reflect:|All publicly available information
+A|A6|Strong Form EMH says prices reflect:|All information including insider knowledge
+A|A6|If Weak Form EMH is true then what does not work?|Technical analysis
+A|A6|If Semi-Strong EMH is true then what does not work?|Fundamental analysis
+A|A6|If Strong Form EMH is true then what does not work?|Even insider information cannot generate excess returns
+A|A6|The Adaptive Market Hypothesis was proposed by:|Andrew Lo
+A|A6|The Adaptive Market Hypothesis says:|Market efficiency varies over time with conditions
+A|A6|Behavioral finance challenges EMH by showing:|Systematic biases create mispricings
+A|A6|Bubbles and crashes are evidence against:|The Efficient Market Hypothesis
+A|A6|EMH implies that consistently beating the market is:|Impossible
+A|A6|Random Walk Theory is related to:|Efficient Market Hypothesis
+A|A6|Random Walk suggests price changes are:|Independent and random
+A|A6|Critics of EMH point to:|Fat tails, momentum effects, and behavioral biases
+A|A6|Anomalies like momentum and value effects challenge:|EMH
+A|A6|The January Effect is an example of:|A market anomaly that contradicts EMH
+A|A6|If markets were perfectly efficient there would be no need for:|Financial analysts
+A|A7|A centralized exchange is:|A single venue where all orders are matched
+A|A7|An OTC market is:|Decentralized trading directly between parties
+A|A7|An ECN is:|Electronic Communication Network providing direct market access
+A|A7|A Dark Pool is:|A private exchange for large institutional orders
+A|A7|An auction market matches:|Buyers and sellers through a central mechanism
+A|A7|A dealer market uses:|Market makers who quote both bid and ask
+A|A7|NYSE is an example of:|A centralized auction exchange
+A|A7|NASDAQ is an example of:|A dealer market
+A|A7|Forex is traded on:|OTC markets, not centralized exchanges
+A|A7|An ATS is:|Alternative Trading System operating outside traditional exchanges
+A|A7|HFT stands for:|High-Frequency Trading
+A|A7|HFT relies on:|Speed and algorithmic execution
+A|A7|Dark pools hide:|Large institutional order sizes from the public
+A|A7|Advantages of centralized exchanges include:|Transparency, regulation, counterparty protection
+A|A7|Advantages of OTC markets include:|Flexibility, privacy, 24-hour access
+A|A7|Market microstructure studies:|How exchanges operate and orders are processed
+A|A7|A limit order book shows:|All pending buy and sell orders at each price
+A|A7|Price discovery occurs through:|The interaction of supply and demand in the market
+A|A7|Latency in trading refers to:|The delay in data transmission and order execution
+A|A7|Co-location means:|Placing trading servers physically near the exchange
+A|A8|T+2 settlement means:|Trade settles 2 business days after execution
+A|A8|A Clearing House serves as:|A central counterparty guaranteeing trade settlement
+A|A8|CCP stands for:|Central Counterparty
+A|A8|Counterparty risk is:|The risk that the other party in a trade defaults
+A|A8|CCPs reduce:|Counterparty risk by standing between buyer and seller
+A|A8|Delivery vs Payment ensures:|Securities and payment exchange simultaneously
+A|A8|Segregated client funds means:|Client money kept separate from broker company funds
+A|A8|SIPC provides protection up to:|$500,000 for securities customers
+A|A8|Margin call occurs when:|Account equity falls below maintenance margin requirement
+A|A8|Stop out is:|Automatic closure of positions at a critical margin level
+A|A8|Settlement risk is:|Risk that one side delivers but the other does not
+A|A8|Novation in clearing means:|CCP becomes counterparty to both sides of trade
+A|A8|Netting reduces:|The number of transactions that need to settle
+A|A8|Real-time gross settlement processes:|Each transaction individually and immediately
+A|A8|Custodian banks hold:|Securities on behalf of clients
+A|A8|Trade confirmation is:|Documentation that a trade has been executed
+A|A8|Failed trade occurs when:|Settlement does not complete on the expected date
+A|A8|Reconciliation is the process of:|Matching internal records with counterparty records
+A|A8|OTC trades have higher _____ risk than exchange trades.|Counterparty
+A|A8|A prime broker provides:|Clearing, custody, and financing services
+A|A9|KYC stands for:|Know Your Customer
+A|A9|AML stands for:|Anti-Money Laundering
+A|A9|Best execution means:|Brokers must fill orders at the best available price
+A|A9|Circuit breakers halt trading when:|Prices drop rapidly beyond set thresholds
+A|A9|Level 1 circuit breaker triggers at:|7% decline
+A|A9|Level 2 circuit breaker triggers at:|13% decline
+A|A9|Level 3 circuit breaker triggers at:|20% decline — market closed for the day
+A|A9|Negative Balance Protection prevents:|Account balance from going below zero
+A|A9|Negative Balance Protection is mandatory in:|The EU under ESMA rules
+A|A9|EU leverage cap for major forex pairs is:|1:30
+A|A9|Pattern Day Trader rule requires minimum:|$25,000 in a margin account
+A|A9|A Pattern Day Trader executes:|4+ day trades in 5 business days
+A|A9|Regulation FD requires:|Fair disclosure of material information to all investors
+A|A9|The uptick rule restricts:|Short selling on downticks
+A|A9|Investor compensation schemes protect against:|Broker insolvency
+A|A9|Regulated brokers must offer:|Segregated funds, fair execution, dispute resolution
+A|A9|Unregulated brokers carry:|Significantly higher risk of fraud
+A|A9|Short selling regulations require:|Locating shares before selling short
+A|A9|Margin Regulation T sets initial margin at:|50%
+A|A9|Financial regulators exist to:|Protect investors and maintain market integrity
+B|B5|A Line Chart plots:|Only closing prices connected by a line
+B|B5|A Bar Chart shows:|Open, High, Low, Close as a vertical bar
+B|B5|A Candlestick Chart shows:|OHLC with colored body and wicks
+B|B5|The most popular chart type is:|Candlestick
+B|B5|Point and Figure charts focus on:|Price movement only, ignoring time
+B|B5|Renko charts use:|Fixed-size bricks based on price movement
+B|B5|Heikin-Ashi candles use:|Averaged values for smoother trend display
+B|B5|Line charts are best for:|Simple overview of price direction
+B|B5|Bar charts are best for:|Seeing OHLC without candle emphasis
+B|B5|Candlestick charts are best for:|Pattern recognition and visual analysis
+B|B5|Renko charts filter out:|Market noise
+B|B5|Heikin-Ashi charts delay:|Entry and exit signals due to averaging
+B|B5|Log scale charts are useful for:|Viewing percentage-based moves consistently
+B|B5|Linear scale charts show:|Equal dollar amounts per grid line
+B|B5|Tick charts plot:|Each individual price change
+B|B5|Volume charts plot:|A new bar after a set volume traded
+B|B5|Time-based charts plot:|A new bar at fixed time intervals
+B|B5|A 4-hour chart creates a new candle every:|4 hours
+B|B5|Higher timeframe charts have:|Less noise and more reliable signals
+B|B5|Lower timeframe charts have:|More noise and more false signals
+B|B6|An uptrend consists of:|Higher Highs and Higher Lows
+B|B6|A downtrend consists of:|Lower Highs and Lower Lows
+B|B6|A sideways market has:|No clear direction in highs and lows
+B|B6|Dow Theory was developed by:|Charles Dow through Wall Street Journal editorials
+B|B6|Dow Theory says the market has three types of trends:|Primary, Secondary, and Minor
+B|B6|A primary trend lasts:|Months to years
+B|B6|A secondary trend lasts:|Weeks to months
+B|B6|A minor trend lasts:|Days to weeks
+B|B6|The three phases of a primary trend are:|Accumulation, Public Participation, Distribution
+B|B6|Accumulation phase is when:|Smart money quietly buys before the crowd
+B|B6|Public participation phase is when:|The trend is recognized and the crowd joins
+B|B6|Distribution phase is when:|Smart money sells to late buyers
+B|B6|Dow Theory requires indices to:|Confirm each other for a valid trend
+B|B6|Volume should increase:|In the direction of the primary trend
+B|B6|A trend persists until:|A clear reversal signal occurs
+B|B6|Higher timeframe trends are:|More significant and reliable
+B|B6|A correction retraces:|A portion of the previous move
+B|B6|A pullback is a:|Temporary counter-trend move within a larger trend
+B|B6|A retracement becomes a reversal if:|It breaks the previous trend structure
+B|B6|Multi-timeframe analysis means:|Checking the trend on higher timeframes before entry
+B|B7|A Hammer has:|Small body near top with long lower wick
+B|B7|A Shooting Star has:|Small body near bottom with long upper wick
+B|B7|A Doji has:|Open and Close at nearly the same price
+B|B7|A Bullish Engulfing has:|A small bearish candle followed by larger bullish candle
+B|B7|A Bearish Engulfing has:|A small bullish candle followed by larger bearish candle
+B|B7|A Morning Star has:|Three candles: bearish, small body, bullish at bottoms
+B|B7|An Evening Star has:|Three candles: bullish, small body, bearish at tops
+B|B7|A Hanging Man appears at:|The top of an uptrend and looks like a hammer
+B|B7|An Inverted Hammer appears at:|The bottom of a downtrend
+B|B7|A Dragonfly Doji shows:|Support found with no upper wick
+B|B7|A Gravestone Doji shows:|Resistance found with no lower wick
+B|B7|A Long-Legged Doji shows:|High volatility indecision
+B|B7|Tweezer Tops are:|Two candles with equal highs signaling resistance
+B|B7|Tweezer Bottoms are:|Two candles with equal lows signaling support
+B|B7|Dark Cloud Cover is:|A two-candle bearish reversal at tops
+B|B7|Piercing Line is:|A two-candle bullish reversal at bottoms
+B|B7|Three White Soldiers are:|Three progressive bullish candles
+B|B7|Three Black Crows are:|Three progressive bearish candles
+B|B7|A long upper wick shows:|Sellers rejected higher prices
+B|B7|A long lower wick shows:|Buyers rejected lower prices
+B|B7|A Marubozu candle has:|No wicks at all showing pure momentum
+B|B7|Candle patterns are most valid at:|Key support and resistance levels
+B|B7|A Spinning Top shows:|Indecision with small body and long wicks
+B|B7|Pin Bar is another name for:|Hammer or Shooting Star
+B|B7|A rejection candle has:|A long wick rejecting a price level
+B|B7|The body of a candle shows:|The range between open and close
+B|B7|Wicks on a candle show:|Price levels that were tested but rejected
+B|B7|A bullish candle closes:|Above the open
+B|B7|A bearish candle closes:|Below the open
+B|B7|Candle patterns work because:|They reflect consistent human psychology
+B|B8|RSI stands for:|Relative Strength Index
+B|B8|RSI measures:|Speed and magnitude of price changes
+B|B8|RSI ranges from:|0 to 100
+B|B8|RSI above 70 suggests:|Overbought conditions
+B|B8|RSI below 30 suggests:|Oversold conditions
+B|B8|Overbought does not automatically mean:|The price will fall immediately
+B|B8|In strong trends RSI can stay overbought for:|Weeks
+B|B8|MACD consists of:|MACD line, Signal line, and Histogram
+B|B8|MACD measures:|The relationship between two EMAs
+B|B8|A MACD crossover signals:|A change in momentum direction
+B|B8|MACD histogram shows:|Distance between MACD line and Signal line
+B|B8|Stochastic Oscillator compares:|Closing price to the high-low range
+B|B8|Stochastic %K is the:|Fast line
+B|B8|Stochastic %D is the:|Slow signal line
+B|B8|Stochastic above 80 suggests:|Overbought
+B|B8|Stochastic below 20 suggests:|Oversold
+B|B8|Bollinger Bands use:|A moving average plus/minus 2 standard deviations
+B|B8|A Bollinger Squeeze indicates:|Low volatility and impending breakout
+B|B8|ATR measures:|Average volatility over a period
+B|B8|ATR is used for:|Setting stop loss distances
+B|B8|ADX measures:|Trend strength not direction
+B|B8|ADX above 25 means:|Strong trend present
+B|B8|ADX below 20 means:|Weak or no trend
+B|B8|Parabolic SAR dots below price indicate:|Uptrend
+B|B8|Parabolic SAR dots above price indicate:|Downtrend
+B|B8|Ichimoku Cloud has:|5 lines forming a cloud system
+B|B8|Price above the Ichimoku Cloud is:|Bullish
+B|B8|Price below the Ichimoku Cloud is:|Bearish
+B|B8|VWAP stands for:|Volume Weighted Average Price
+B|B8|Using too many indicators causes:|Analysis paralysis and redundant signals
+B|B9|Divergence occurs when:|Price and indicator move in opposite directions
+B|B9|Regular Bullish Divergence is:|Price Lower Low but indicator Higher Low
+B|B9|Regular Bearish Divergence is:|Price Higher High but indicator Lower High
+B|B9|Regular divergence signals:|Potential trend reversal
+B|B9|Hidden Bullish Divergence is:|Price Higher Low but indicator Lower Low
+B|B9|Hidden Bearish Divergence is:|Price Lower High but indicator Higher High
+B|B9|Hidden divergence signals:|Trend continuation
+B|B9|Divergence works because:|It reveals weakening momentum before price turns
+B|B9|Never trade divergence alone because:|It can persist for a long time
+B|B9|Divergence needs a:|Price trigger to confirm the signal
+B|B9|RSI divergence is most reliable at:|Extreme overbought or oversold levels
+B|B9|MACD divergence appears on:|The histogram or MACD line vs price
+B|B9|Volume divergence means:|Price moves but volume does not confirm
+B|B9|Rising price with falling volume suggests:|Weak demand and potential reversal
+B|B9|Falling price with falling volume suggests:|Weak supply and potential bounce
+B|B9|Confirmation means:|Multiple indicators or signals agreeing
+B|B9|Volume confirms a breakout when it:|Increases significantly during the break
+B|B9|Low volume breakout is likely:|A fakeout
+B|B9|Triple confirmation combines:|Price pattern plus indicator plus volume
+B|B9|Divergence on higher timeframes is:|More reliable than on lower timeframes
+C|C6|Backtesting is:|Testing a strategy on historical data
+C|C6|Forward testing or paper trading is:|Testing live in real-time with no real money
+C|C6|Curve fitting is:|Over-optimizing a strategy for past data
+C|C6|Overfitting leads to:|Poor future performance despite great backtest
+C|C6|Walk-forward analysis tests:|Out-of-sample data after in-sample optimization
+C|C6|To avoid overfitting keep rules:|Simple with few parameters
+C|C6|Out-of-sample testing uses:|Data the strategy was not optimized on
+C|C6|A robust strategy works in:|Multiple market conditions not just one
+C|C6|Look-ahead bias occurs when:|Backtesting uses future information not available at time
+C|C6|Survivorship bias in backtesting ignores:|Delisted or failed instruments
+C|C6|Profit Factor equals:|Gross Profit divided by Gross Loss
+C|C6|A Profit Factor above 1.5 is considered:|Good
+C|C6|A Profit Factor below 1.0 means:|The system is losing money
+C|C6|Key backtest metrics include:|Expectancy, Profit Factor, Max Drawdown, Sharpe Ratio
+C|C6|Monte Carlo simulation randomizes:|Trade order to estimate range of outcomes
+C|C6|Monte Carlo helps estimate:|Worst-case drawdown probability
+C|C6|Minimum sample size for reliable backtest is:|100+ trades
+C|C6|Slippage should be included in backtests to:|Simulate real execution conditions
+C|C6|Commission costs should be included because:|They erode edge significantly over many trades
+C|C6|A strategy that only works on one pair is likely:|Overfit
+D|D6|Fiduciary duty means:|Acting in the best interest of clients
+D|D6|A conflict of interest must be:|Disclosed and managed transparently
+D|D6|Independence in analysis means:|Being free from external pressure or bias
+D|D6|Objectivity means:|Basing recommendations on facts not relationships
+D|D6|Material non-public information should:|Never be traded on or shared
+D|D6|Insider trading involves:|Using MNPI to gain an unfair advantage
+D|D6|Duty of loyalty means:|Putting client interests above your own
+D|D6|Duty of care means:|Acting with competence and diligence
+D|D6|Misrepresentation of qualifications is:|Unethical and potentially illegal
+D|D6|Professional competence requires:|Ongoing education and staying current
+D|D6|Confidentiality means:|Protecting client information from disclosure
+D|D6|Fair dealing requires:|Treating all clients equitably
+D|D6|Suitability means:|Matching recommendations to client circumstances
+D|D6|Record keeping obligations include:|Maintaining documentation of all transactions
+D|D6|Whistleblower protections exist to:|Encourage reporting without fear of retaliation
+D|D6|A code of ethics establishes:|Standards of professional behavior
+D|D6|Violations of ethics codes can result in:|Suspension, termination, or legal action
+D|D6|Integrity in finance means:|Being honest and transparent in all dealings
+D|D6|Reasonable basis requires:|Supporting every recommendation with research
+D|D6|Proper disclosure includes:|Fees, risks, conflicts, and material facts
+A|A5|The Dow Theory editorials were published between:|1900 and 1902
+A|A5|Technical analysis is sometimes called:|Charting or chart analysis
+A|A5|TA can be applied to any timeframe from:|Tick charts to monthly charts
+A|A6|A market anomaly is:|A pattern that contradicts EMH
+A|A6|Momentum effect means:|Winning stocks continue to win short-term
+A|A6|Value effect means:|Cheap stocks outperform over time
+A|A7|Best execution requires brokers to:|Get the best available price for client orders
+A|A7|Fragmentation of markets means:|Liquidity spread across multiple venues
+A|A7|A smart order router sends orders to:|The venue offering the best price
+A|A8|FOP delivery means:|Free of Payment — securities delivered without cash
+A|A8|A global custodian holds assets across:|Multiple countries and jurisdictions
+A|A9|Front running by a broker is:|Illegal market abuse
+A|A9|Suitability rules require:|Matching investment advice to client profile
+A|A9|The purpose of financial regulation is:|Protecting investors and ensuring fair markets
+B|B5|Equivolume charts show:|Volume integrated into the width of price bars
+B|B5|Market Profile charts display:|Price over time in bell curve distribution
+B|B6|A trend channel is broken when:|Price closes outside the channel boundary
+B|B6|Secondary trends move against:|The primary trend direction
+B|B6|Support and resistance become stronger with:|More touches at the same level
+B|B7|Harami pattern is:|A small candle inside the previous larger candle
+B|B7|Harami indicates:|Potential reversal or indecision
+B|B7|A Belt Hold is a:|Long marubozu candle opening at high or low
+B|B7|Abandoned Baby pattern has:|Gaps on both sides of the middle doji
+B|B8|CCI stands for:|Commodity Channel Index
+B|B8|CCI measures:|Deviation of price from its statistical mean
+B|B8|Williams %R is similar to:|Stochastic Oscillator but inverted
+B|B8|Rate of Change indicator measures:|Percentage change over N periods
+B|B8|Momentum indicator measures:|Speed of price change
+B|B9|Convergence means:|Price and indicator moving in the same direction
+B|B9|Stochastic divergence is most valid when:|%K and %D are at extreme levels
+B|B9|OBV divergence means:|On Balance Volume disagrees with price direction
+B|B9|Multi-indicator confirmation reduces:|False signals
+B|B9|The best confirmation combines:|Different indicator types not similar ones
+C|C1|Account $20,000. Risk 1%. Stop 40 pips. Lot Size?|0.05 Lots
+C|C1|Account $100,000. Risk 0.5%. Stop 50 pips. Lot Size?|0.10 Lots
+C|C1|Account $3,000. Risk 2%. Stop 30 pips. Lot Size?|0.02 Lots
+C|C1|Risk $150. Stop 75 pips. Value per pip?|$2
+C|C1|Risk $400. Stop 40 pips. Value per pip?|$10
+C|C1|Mini Lot value per pip is roughly:|$1
+C|C2|With 1:3 R:R you can lose about ___% and still break even.|75%
+C|C2|Risking $100 to make $400 is R:R of:|1:4
+C|C2|Risking $200 to make $100 is R:R of:|2:1 (poor)
+C|C2|A professional minimum R:R is typically:|1:2 or better
+C|C3|Account loses 15%. Recovery gain needed?|17.6%
+C|C3|Account loses 25%. Recovery gain needed?|33.3%
+C|C3|Account loses 35%. Recovery gain needed?|53.8%
+C|C3|Account loses 45%. Recovery gain needed?|81.8%
+C|C3|Max Drawdown is the:|Largest peak-to-trough decline historically
+C|C3|An Underwater Curve shows:|How long an account stays below its peak
+C|C3|Calmar Ratio equals:|Annual Return divided by Max Drawdown
+C|C3|Sterling Ratio divides return by:|Average Drawdown
+C|C4|Win Rate 55%. Avg Win $80. Avg Loss $60. Expectancy?|+$17
+C|C4|Win Rate 45%. Avg Win $120. Avg Loss $80. Expectancy?|+$10
+C|C4|Win Rate 35%. Avg Win $150. Avg Loss $60. Expectancy?|+$13.50
+C|C4|A streak of 10 losses with 50% win rate probability is:|1/1024 or about 0.1%
+C|C4|Geometric Mean is always _____ Arithmetic Mean if variance exists.|Lower than
+C|C4|Arithmetic Mean is the:|Simple average of returns
+C|C5|Pairs Trading goes Long and Short on:|Two correlated assets simultaneously
+C|C5|Statistical Arbitrage uses:|Mean reversion of correlated assets
+C|C5|Optimal F is a variation of:|Kelly Criterion for position sizing
+C|C5|R-Squared measures:|How well returns fit a benchmark
+C|C5|Dollar Cost Averaging is a form of:|Scaling into positions over time
+C|C5|Fixed Ratio sizing is based on:|Accumulated profit rather than equity percentage
+C|C5|Volatility Targeting aims for:|Consistent risk exposure across conditions
+C|C5|Carry Cost is relevant for:|Holding positions overnight or long-term
+C|C6|A system with 20+ parameters is likely:|Overfit to historical data
+C|C6|Walk-forward cycles should:|Progressively move through time periods
+C|C6|Data mining bias occurs when:|Testing many rules until one fits by chance
+C|C6|Optimization should focus on:|Robustness across parameters not single best result
+C|C6|Sharpe Ratio in backtesting measures:|Risk-adjusted return quality
+C|C6|Maximum consecutive losses in backtest shows:|Worst losing streak to prepare for
+C|C6|Average trade duration in backtest shows:|How long capital is tied up
+C|C6|Trade frequency affects:|Commission impact and opportunity cost
+C|C6|A system tested on one pair for one year has:|Insufficient sample for confidence
+C|C6|Benchmark comparison in backtesting compares to:|Buy-and-hold or market return
+D|D1|Pessimism Bias underestimates:|Positive outcomes
+D|D1|Illusion of Validity is trusting:|Invalid or unreliable predictions
+D|D1|Selection Bias skews data due to:|Non-random selection of information
+D|D1|Probability Neglect ignores:|Base rates when assessing risk
+D|D1|Risk Ignorance is:|Denying that risk exists
+D|D1|Ego Depletion is similar to:|Decision Fatigue
+D|D1|Cognitive Dissonance in trading causes:|Rationalizing bad trades instead of closing them
+D|D1|The Disposition Effect causes traders to:|Sell winners too early and hold losers too long
+D|D2|The best time to assess your mental state is:|Before the trading session begins
+D|D2|A cooling off period after losses should last:|At least the rest of the trading day
+D|D2|Overtrading is often caused by:|Boredom or the need for action
+D|D2|Physical exercise before trading helps:|Reduce cortisol and improve focus
+D|D2|Sleep deprivation impairs trading by:|Reducing decision-making quality
+D|D2|Mindfulness in trading means:|Being present and aware of emotional state
+D|D2|Emotional journaling tracks:|Feelings alongside trade data for pattern analysis
+D|D2|Peak performance trading requires:|Physical health, emotional balance, and preparation
+D|D3|If-Then planning prepares for:|Multiple scenarios before they occur
+D|D3|A watchlist should be reviewed:|Before each trading session
+D|D3|Context determines the:|Probability that a setup will succeed
+D|D3|Reviewing trading journals reveals:|Patterns in mistakes you cannot see in the moment
+D|D3|Financial stress impairs trading because:|Need for money creates fear-based decisions
+D|D3|Trading with scared money leads to:|Poor decision-making and excessive caution or risk
+D|D3|Automating execution removes:|Discretionary errors caused by emotions
+D|D3|Semi-automated trading maintains:|Human oversight for strategy decisions
+D|D3|A pre-market routine should include:|News check, level marking, plan review
+D|D3|A post-market routine should include:|Journal entry, performance review, next-day planning
+D|D4|The Weekend Effect causes:|Potential price gaps when markets reopen
+D|D4|Alpha Decay means:|An edge weakens over time as more traders discover it
+D|D4|Regime Change in markets means:|Fundamental shift in how the market behaves
+D|D4|Curve Fitting is dangerous because:|It memorizes noise instead of finding real patterns
+D|D4|A systematic trader follows:|Predefined rules without discretion
+D|D4|A discretionary trader uses:|Judgment and experience for decisions
+D|D4|The best systems are:|Simple enough to understand and robust across conditions
+D|D4|Whipsaw is a:|False signal caused by choppy price action
+D|D5|Guaranteed returns in trading are:|Always fraudulent claims
+D|D5|Wash Trading creates:|Fake volume to make an asset appear active
+D|D5|Layering is a form of:|Market manipulation using stacked fake orders
+D|D5|A Ponzi scheme collapses when:|New money stops flowing in
+D|D5|Signal sellers should provide:|Independently verified track records
+D|D5|Introducing Brokers earn:|Commission or rebate for referring clients
+D|D5|White Label brokers use:|Another company technology under their own brand
+D|D5|Prime of Prime serves:|Smaller brokers by aggregating tier-1 liquidity
+D|D5|Adverse Selection is:|Risk of trading against better-informed participants
+D|D5|Last Look allows liquidity providers to:|Reject orders before execution
+D|D6|Professionalism in trading requires:|Continuous education and ethical behavior
+D|D6|Client fund protection is ensured through:|Segregated accounts and compensation schemes
+D|D6|Market integrity depends on:|All participants following ethical standards
+D|D6|A compliance officer ensures:|The firm follows all regulatory requirements
+D|D6|Breach of fiduciary duty can result in:|Legal liability and loss of license
+D|D6|Transparency in fee disclosure means:|Clients know all costs before committing
+D|D6|Best interest standard means:|Recommendations must benefit the client
+D|D6|An ethics violation can result in:|Fines, suspension, or criminal prosecution
+D|D6|Proper risk disclosure includes:|Explaining potential for total loss of capital
+D|D6|Ethical selling of financial products requires:|Full transparency about risks and costs

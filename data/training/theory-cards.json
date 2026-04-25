@@ -1,0 +1,2012 @@
+{
+  "1.1": {
+    "topic_id": "1.1",
+    "topic_title": "What is technical analysis",
+    "module_id": "S1",
+    "cards": [
+      {
+        "card_id": "1.1.01",
+        "front": "What is the core importance of 'Price discounts info' in the study of What is technical analysis?",
+        "back": "Crucial metric regarding 'Price discounts info'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Price discounts info"
+      },
+      {
+        "card_id": "1.1.02",
+        "front": "What is the core importance of 'History repeats' in the study of What is technical analysis?",
+        "back": "Crucial metric regarding 'History repeats'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "History repeats"
+      },
+      {
+        "card_id": "1.1.03",
+        "front": "What is the core importance of 'TA vs FA' in the study of What is technical analysis?",
+        "back": "Crucial metric regarding 'TA vs FA'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "TA vs FA"
+      },
+      {
+        "card_id": "1.1.04",
+        "front": "What is the core importance of 'Charles Dow' in the study of What is technical analysis?",
+        "back": "Crucial metric regarding 'Charles Dow'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Charles Dow"
+      },
+      {
+        "card_id": "1.1.05",
+        "front": "What is the core importance of 'Chart patterns' in the study of What is technical analysis?",
+        "back": "Crucial metric regarding 'Chart patterns'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Chart patterns"
+      },
+      {
+        "card_id": "1.1.06",
+        "front": "What is the core importance of 'Price action' in the study of What is technical analysis?",
+        "back": "Crucial metric regarding 'Price action'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Price action"
+      },
+      {
+        "card_id": "1.1.07",
+        "front": "What is the core importance of 'Art vs Science' in the study of What is technical analysis?",
+        "back": "Crucial metric regarding 'Art vs Science'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Art vs Science"
+      },
+      {
+        "card_id": "1.1.08",
+        "front": "What is the core importance of 'Market trends' in the study of What is technical analysis?",
+        "back": "Crucial metric regarding 'Market trends'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Market trends"
+      },
+      {
+        "card_id": "1.1.09",
+        "front": "What is the core importance of 'Volume validation' in the study of What is technical analysis?",
+        "back": "Crucial metric regarding 'Volume validation'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Volume validation"
+      },
+      {
+        "card_id": "1.1.10",
+        "front": "What is the core importance of 'Psychology in TA' in the study of What is technical analysis?",
+        "back": "Crucial metric regarding 'Psychology in TA'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Psychology in TA"
+      }
+    ]
+  },
+  "1.2": {
+    "topic_id": "1.2",
+    "topic_title": "Efficient Market Hypothesis",
+    "module_id": "S1",
+    "cards": [
+      {
+        "card_id": "1.2.01",
+        "front": "What is the core importance of 'Weak form' in the study of Efficient Market Hypothesis?",
+        "back": "Crucial metric regarding 'Weak form'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Weak form"
+      },
+      {
+        "card_id": "1.2.02",
+        "front": "What is the core importance of 'Semi-strong form' in the study of Efficient Market Hypothesis?",
+        "back": "Crucial metric regarding 'Semi-strong form'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Semi-strong form"
+      },
+      {
+        "card_id": "1.2.03",
+        "front": "What is the core importance of 'Strong form' in the study of Efficient Market Hypothesis?",
+        "back": "Crucial metric regarding 'Strong form'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Strong form"
+      },
+      {
+        "card_id": "1.2.04",
+        "front": "What is the core importance of 'Random walk' in the study of Efficient Market Hypothesis?",
+        "back": "Crucial metric regarding 'Random walk'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Random walk"
+      },
+      {
+        "card_id": "1.2.05",
+        "front": "What is the core importance of 'Anomalies' in the study of Efficient Market Hypothesis?",
+        "back": "Crucial metric regarding 'Anomalies'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Anomalies"
+      },
+      {
+        "card_id": "1.2.06",
+        "front": "What is the core importance of 'Passive vs Active' in the study of Efficient Market Hypothesis?",
+        "back": "Crucial metric regarding 'Passive vs Active'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Passive vs Active"
+      },
+      {
+        "card_id": "1.2.07",
+        "front": "What is the core importance of 'Information speed' in the study of Efficient Market Hypothesis?",
+        "back": "Crucial metric regarding 'Information speed'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Information speed"
+      },
+      {
+        "card_id": "1.2.08",
+        "front": "What is the core importance of 'Rational investors' in the study of Efficient Market Hypothesis?",
+        "back": "Crucial metric regarding 'Rational investors'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Rational investors"
+      },
+      {
+        "card_id": "1.2.09",
+        "front": "What is the core importance of 'Arbitrage limits' in the study of Efficient Market Hypothesis?",
+        "back": "Crucial metric regarding 'Arbitrage limits'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Arbitrage limits"
+      },
+      {
+        "card_id": "1.2.10",
+        "front": "What is the core importance of 'Technical challenge' in the study of Efficient Market Hypothesis?",
+        "back": "Crucial metric regarding 'Technical challenge'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Technical challenge"
+      }
+    ]
+  },
+  "1.3": {
+    "topic_id": "1.3",
+    "topic_title": "Behavioral finance",
+    "module_id": "S1",
+    "cards": [
+      {
+        "card_id": "1.3.01",
+        "front": "What is the core importance of 'Loss aversion' in the study of Behavioral finance?",
+        "back": "Crucial metric regarding 'Loss aversion'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Loss aversion"
+      },
+      {
+        "card_id": "1.3.02",
+        "front": "What is the core importance of 'Overconfidence' in the study of Behavioral finance?",
+        "back": "Crucial metric regarding 'Overconfidence'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Overconfidence"
+      },
+      {
+        "card_id": "1.3.03",
+        "front": "What is the core importance of 'Herd mentality' in the study of Behavioral finance?",
+        "back": "Crucial metric regarding 'Herd mentality'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Herd mentality"
+      },
+      {
+        "card_id": "1.3.04",
+        "front": "What is the core importance of 'Mental accounting' in the study of Behavioral finance?",
+        "back": "Crucial metric regarding 'Mental accounting'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Mental accounting"
+      },
+      {
+        "card_id": "1.3.05",
+        "front": "What is the core importance of 'Confirmation bias' in the study of Behavioral finance?",
+        "back": "Crucial metric regarding 'Confirmation bias'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Confirmation bias"
+      },
+      {
+        "card_id": "1.3.06",
+        "front": "What is the core importance of 'Framing effect' in the study of Behavioral finance?",
+        "back": "Crucial metric regarding 'Framing effect'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Framing effect"
+      },
+      {
+        "card_id": "1.3.07",
+        "front": "What is the core importance of 'Anchoring' in the study of Behavioral finance?",
+        "back": "Crucial metric regarding 'Anchoring'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Anchoring"
+      },
+      {
+        "card_id": "1.3.08",
+        "front": "What is the core importance of 'Recency bias' in the study of Behavioral finance?",
+        "back": "Crucial metric regarding 'Recency bias'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Recency bias"
+      },
+      {
+        "card_id": "1.3.09",
+        "front": "What is the core importance of 'Regret aversion' in the study of Behavioral finance?",
+        "back": "Crucial metric regarding 'Regret aversion'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Regret aversion"
+      },
+      {
+        "card_id": "1.3.10",
+        "front": "What is the core importance of 'Gambler's fallacy' in the study of Behavioral finance?",
+        "back": "Crucial metric regarding 'Gambler's fallacy'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Gambler's fallacy"
+      }
+    ]
+  },
+  "1.4": {
+    "topic_id": "1.4",
+    "topic_title": "Market participants",
+    "module_id": "S1",
+    "cards": [
+      {
+        "card_id": "1.4.01",
+        "front": "What is the core importance of 'Retail traders' in the study of Market participants?",
+        "back": "Crucial metric regarding 'Retail traders'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Retail traders"
+      },
+      {
+        "card_id": "1.4.02",
+        "front": "What is the core importance of 'Institutional funds' in the study of Market participants?",
+        "back": "Crucial metric regarding 'Institutional funds'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Institutional funds"
+      },
+      {
+        "card_id": "1.4.03",
+        "front": "What is the core importance of 'Market makers' in the study of Market participants?",
+        "back": "Crucial metric regarding 'Market makers'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Market makers"
+      },
+      {
+        "card_id": "1.4.04",
+        "front": "What is the core importance of 'Hedge funds' in the study of Market participants?",
+        "back": "Crucial metric regarding 'Hedge funds'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Hedge funds"
+      },
+      {
+        "card_id": "1.4.05",
+        "front": "What is the core importance of 'Central banks' in the study of Market participants?",
+        "back": "Crucial metric regarding 'Central banks'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Central banks"
+      },
+      {
+        "card_id": "1.4.06",
+        "front": "What is the core importance of 'Algorithmic desks' in the study of Market participants?",
+        "back": "Crucial metric regarding 'Algorithmic desks'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Algorithmic desks"
+      },
+      {
+        "card_id": "1.4.07",
+        "front": "What is the core importance of 'Arbitrageurs' in the study of Market participants?",
+        "back": "Crucial metric regarding 'Arbitrageurs'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Arbitrageurs"
+      },
+      {
+        "card_id": "1.4.08",
+        "front": "What is the core importance of 'Speculators' in the study of Market participants?",
+        "back": "Crucial metric regarding 'Speculators'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Speculators"
+      },
+      {
+        "card_id": "1.4.09",
+        "front": "What is the core importance of 'Hedgers' in the study of Market participants?",
+        "back": "Crucial metric regarding 'Hedgers'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Hedgers"
+      },
+      {
+        "card_id": "1.4.10",
+        "front": "What is the core importance of 'Prop shops' in the study of Market participants?",
+        "back": "Crucial metric regarding 'Prop shops'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Prop shops"
+      }
+    ]
+  },
+  "1.5": {
+    "topic_id": "1.5",
+    "topic_title": "Market structure overview",
+    "module_id": "S1",
+    "cards": [
+      {
+        "card_id": "1.5.01",
+        "front": "What is the core importance of 'Auction vs Dealer' in the study of Market structure overview?",
+        "back": "Crucial metric regarding 'Auction vs Dealer'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Auction vs Dealer"
+      },
+      {
+        "card_id": "1.5.02",
+        "front": "What is the core importance of 'Order book depth' in the study of Market structure overview?",
+        "back": "Crucial metric regarding 'Order book depth'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Order book depth"
+      },
+      {
+        "card_id": "1.5.03",
+        "front": "What is the core importance of 'Bid-ask spread' in the study of Market structure overview?",
+        "back": "Crucial metric regarding 'Bid-ask spread'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Bid-ask spread"
+      },
+      {
+        "card_id": "1.5.04",
+        "front": "What is the core importance of 'Dark pools' in the study of Market structure overview?",
+        "back": "Crucial metric regarding 'Dark pools'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Dark pools"
+      },
+      {
+        "card_id": "1.5.05",
+        "front": "What is the core importance of 'ECNs' in the study of Market structure overview?",
+        "back": "Crucial metric regarding 'ECNs'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "ECNs"
+      },
+      {
+        "card_id": "1.5.06",
+        "front": "What is the core importance of 'OTC trading' in the study of Market structure overview?",
+        "back": "Crucial metric regarding 'OTC trading'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "OTC trading"
+      },
+      {
+        "card_id": "1.5.07",
+        "front": "What is the core importance of 'Market orders' in the study of Market structure overview?",
+        "back": "Crucial metric regarding 'Market orders'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Market orders"
+      },
+      {
+        "card_id": "1.5.08",
+        "front": "What is the core importance of 'Limit orders' in the study of Market structure overview?",
+        "back": "Crucial metric regarding 'Limit orders'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Limit orders"
+      },
+      {
+        "card_id": "1.5.09",
+        "front": "What is the core importance of 'Stop orders' in the study of Market structure overview?",
+        "back": "Crucial metric regarding 'Stop orders'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Stop orders"
+      },
+      {
+        "card_id": "1.5.10",
+        "front": "What is the core importance of 'High frequency' in the study of Market structure overview?",
+        "back": "Crucial metric regarding 'High frequency'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "High frequency"
+      }
+    ]
+  },
+  "2.1": {
+    "topic_id": "2.1",
+    "topic_title": "Chart types",
+    "module_id": "S2",
+    "cards": [
+      {
+        "card_id": "2.1.01",
+        "front": "What is the core importance of 'Line charts' in the study of Chart types?",
+        "back": "Crucial metric regarding 'Line charts'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Line charts"
+      },
+      {
+        "card_id": "2.1.02",
+        "front": "What is the core importance of 'Bar charts' in the study of Chart types?",
+        "back": "Crucial metric regarding 'Bar charts'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Bar charts"
+      },
+      {
+        "card_id": "2.1.03",
+        "front": "What is the core importance of 'Candlestick charts' in the study of Chart types?",
+        "back": "Crucial metric regarding 'Candlestick charts'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Candlestick charts"
+      },
+      {
+        "card_id": "2.1.04",
+        "front": "What is the core importance of 'Point & Figure' in the study of Chart types?",
+        "back": "Crucial metric regarding 'Point & Figure'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Point & Figure"
+      },
+      {
+        "card_id": "2.1.05",
+        "front": "What is the core importance of 'Renko charts' in the study of Chart types?",
+        "back": "Crucial metric regarding 'Renko charts'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Renko charts"
+      },
+      {
+        "card_id": "2.1.06",
+        "front": "What is the core importance of 'Heikin Ashi' in the study of Chart types?",
+        "back": "Crucial metric regarding 'Heikin Ashi'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Heikin Ashi"
+      },
+      {
+        "card_id": "2.1.07",
+        "front": "What is the core importance of 'Kagi charts' in the study of Chart types?",
+        "back": "Crucial metric regarding 'Kagi charts'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Kagi charts"
+      },
+      {
+        "card_id": "2.1.08",
+        "front": "What is the core importance of 'Log vs Linear scale' in the study of Chart types?",
+        "back": "Crucial metric regarding 'Log vs Linear scale'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Log vs Linear scale"
+      },
+      {
+        "card_id": "2.1.09",
+        "front": "What is the core importance of 'Volume by price' in the study of Chart types?",
+        "back": "Crucial metric regarding 'Volume by price'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Volume by price"
+      },
+      {
+        "card_id": "2.1.10",
+        "front": "What is the core importance of 'Timeframes' in the study of Chart types?",
+        "back": "Crucial metric regarding 'Timeframes'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Timeframes"
+      }
+    ]
+  },
+  "2.2": {
+    "topic_id": "2.2",
+    "topic_title": "Trend theory & Dow Theory",
+    "module_id": "S2",
+    "cards": [
+      {
+        "card_id": "2.2.01",
+        "front": "What is the core importance of 'Primary trends' in the study of Trend theory & Dow Theory?",
+        "back": "Crucial metric regarding 'Primary trends'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Primary trends"
+      },
+      {
+        "card_id": "2.2.02",
+        "front": "What is the core importance of 'Secondary trends' in the study of Trend theory & Dow Theory?",
+        "back": "Crucial metric regarding 'Secondary trends'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Secondary trends"
+      },
+      {
+        "card_id": "2.2.03",
+        "front": "What is the core importance of 'Minor trends' in the study of Trend theory & Dow Theory?",
+        "back": "Crucial metric regarding 'Minor trends'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Minor trends"
+      },
+      {
+        "card_id": "2.2.04",
+        "front": "What is the core importance of 'Accumulation phase' in the study of Trend theory & Dow Theory?",
+        "back": "Crucial metric regarding 'Accumulation phase'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Accumulation phase"
+      },
+      {
+        "card_id": "2.2.05",
+        "front": "What is the core importance of 'Public participation' in the study of Trend theory & Dow Theory?",
+        "back": "Crucial metric regarding 'Public participation'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Public participation"
+      },
+      {
+        "card_id": "2.2.06",
+        "front": "What is the core importance of 'Distribution phase' in the study of Trend theory & Dow Theory?",
+        "back": "Crucial metric regarding 'Distribution phase'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Distribution phase"
+      },
+      {
+        "card_id": "2.2.07",
+        "front": "What is the core importance of 'Confirmation principle' in the study of Trend theory & Dow Theory?",
+        "back": "Crucial metric regarding 'Confirmation principle'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Confirmation principle"
+      },
+      {
+        "card_id": "2.2.08",
+        "front": "What is the core importance of 'Volume trend' in the study of Trend theory & Dow Theory?",
+        "back": "Crucial metric regarding 'Volume trend'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Volume trend"
+      },
+      {
+        "card_id": "2.2.09",
+        "front": "What is the core importance of 'Peak and trough' in the study of Trend theory & Dow Theory?",
+        "back": "Crucial metric regarding 'Peak and trough'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Peak and trough"
+      },
+      {
+        "card_id": "2.2.10",
+        "front": "What is the core importance of 'Trend end' in the study of Trend theory & Dow Theory?",
+        "back": "Crucial metric regarding 'Trend end'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Trend end"
+      }
+    ]
+  },
+  "2.3": {
+    "topic_id": "2.3",
+    "topic_title": "Support, resistance & trendlines",
+    "module_id": "S2",
+    "cards": [
+      {
+        "card_id": "2.3.01",
+        "front": "What is the core importance of 'Support definition' in the study of Support, resistance & trendlines?",
+        "back": "Crucial metric regarding 'Support definition'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Support definition"
+      },
+      {
+        "card_id": "2.3.02",
+        "front": "What is the core importance of 'Resistance definition' in the study of Support, resistance & trendlines?",
+        "back": "Crucial metric regarding 'Resistance definition'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Resistance definition"
+      },
+      {
+        "card_id": "2.3.03",
+        "front": "What is the core importance of 'Role reversal' in the study of Support, resistance & trendlines?",
+        "back": "Crucial metric regarding 'Role reversal'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Role reversal"
+      },
+      {
+        "card_id": "2.3.04",
+        "front": "What is the core importance of 'Trendline angles' in the study of Support, resistance & trendlines?",
+        "back": "Crucial metric regarding 'Trendline angles'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Trendline angles"
+      },
+      {
+        "card_id": "2.3.05",
+        "front": "What is the core importance of 'Breakouts' in the study of Support, resistance & trendlines?",
+        "back": "Crucial metric regarding 'Breakouts'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Breakouts"
+      },
+      {
+        "card_id": "2.3.06",
+        "front": "What is the core importance of 'False breakouts' in the study of Support, resistance & trendlines?",
+        "back": "Crucial metric regarding 'False breakouts'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "False breakouts"
+      },
+      {
+        "card_id": "2.3.07",
+        "front": "What is the core importance of 'Channels' in the study of Support, resistance & trendlines?",
+        "back": "Crucial metric regarding 'Channels'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Channels"
+      },
+      {
+        "card_id": "2.3.08",
+        "front": "What is the core importance of 'Significance factors' in the study of Support, resistance & trendlines?",
+        "back": "Crucial metric regarding 'Significance factors'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Significance factors"
+      },
+      {
+        "card_id": "2.3.09",
+        "front": "What is the core importance of 'Internal trendlines' in the study of Support, resistance & trendlines?",
+        "back": "Crucial metric regarding 'Internal trendlines'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Internal trendlines"
+      },
+      {
+        "card_id": "2.3.10",
+        "front": "What is the core importance of 'Polite touches' in the study of Support, resistance & trendlines?",
+        "back": "Crucial metric regarding 'Polite touches'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Polite touches"
+      }
+    ]
+  },
+  "2.4": {
+    "topic_id": "2.4",
+    "topic_title": "Candlestick patterns",
+    "module_id": "S2",
+    "cards": [
+      {
+        "card_id": "2.4.01",
+        "front": "What is the core importance of 'Hammer / Hanging Man' in the study of Candlestick patterns?",
+        "back": "Crucial metric regarding 'Hammer / Hanging Man'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Hammer / Hanging Man"
+      },
+      {
+        "card_id": "2.4.02",
+        "front": "What is the core importance of 'Engulfing patterns' in the study of Candlestick patterns?",
+        "back": "Crucial metric regarding 'Engulfing patterns'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Engulfing patterns"
+      },
+      {
+        "card_id": "2.4.03",
+        "front": "What is the core importance of 'Doji variations' in the study of Candlestick patterns?",
+        "back": "Crucial metric regarding 'Doji variations'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Doji variations"
+      },
+      {
+        "card_id": "2.4.04",
+        "front": "What is the core importance of 'Morning/Evening stars' in the study of Candlestick patterns?",
+        "back": "Crucial metric regarding 'Morning/Evening stars'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Morning/Evening stars"
+      },
+      {
+        "card_id": "2.4.05",
+        "front": "What is the core importance of 'Harami' in the study of Candlestick patterns?",
+        "back": "Crucial metric regarding 'Harami'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Harami"
+      },
+      {
+        "card_id": "2.4.06",
+        "front": "What is the core importance of 'Marubozu' in the study of Candlestick patterns?",
+        "back": "Crucial metric regarding 'Marubozu'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Marubozu"
+      },
+      {
+        "card_id": "2.4.07",
+        "front": "What is the core importance of 'Piercing line' in the study of Candlestick patterns?",
+        "back": "Crucial metric regarding 'Piercing line'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Piercing line"
+      },
+      {
+        "card_id": "2.4.08",
+        "front": "What is the core importance of 'Dark cloud cover' in the study of Candlestick patterns?",
+        "back": "Crucial metric regarding 'Dark cloud cover'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Dark cloud cover"
+      },
+      {
+        "card_id": "2.4.09",
+        "front": "What is the core importance of 'Tweezer tops' in the study of Candlestick patterns?",
+        "back": "Crucial metric regarding 'Tweezer tops'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Tweezer tops"
+      },
+      {
+        "card_id": "2.4.10",
+        "front": "What is the core importance of 'Three white soldiers' in the study of Candlestick patterns?",
+        "back": "Crucial metric regarding 'Three white soldiers'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Three white soldiers"
+      }
+    ]
+  },
+  "2.5": {
+    "topic_id": "2.5",
+    "topic_title": "Chart patterns",
+    "module_id": "S2",
+    "cards": [
+      {
+        "card_id": "2.5.01",
+        "front": "What is the core importance of 'Head and Shoulders' in the study of Chart patterns?",
+        "back": "Crucial metric regarding 'Head and Shoulders'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Head and Shoulders"
+      },
+      {
+        "card_id": "2.5.02",
+        "front": "What is the core importance of 'Double tops/bottoms' in the study of Chart patterns?",
+        "back": "Crucial metric regarding 'Double tops/bottoms'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Double tops/bottoms"
+      },
+      {
+        "card_id": "2.5.03",
+        "front": "What is the core importance of 'Symmetrical triangles' in the study of Chart patterns?",
+        "back": "Crucial metric regarding 'Symmetrical triangles'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Symmetrical triangles"
+      },
+      {
+        "card_id": "2.5.04",
+        "front": "What is the core importance of 'Ascending triangles' in the study of Chart patterns?",
+        "back": "Crucial metric regarding 'Ascending triangles'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Ascending triangles"
+      },
+      {
+        "card_id": "2.5.05",
+        "front": "What is the core importance of 'Descending triangles' in the study of Chart patterns?",
+        "back": "Crucial metric regarding 'Descending triangles'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Descending triangles"
+      },
+      {
+        "card_id": "2.5.06",
+        "front": "What is the core importance of 'Flags' in the study of Chart patterns?",
+        "back": "Crucial metric regarding 'Flags'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Flags"
+      },
+      {
+        "card_id": "2.5.07",
+        "front": "What is the core importance of 'Pennants' in the study of Chart patterns?",
+        "back": "Crucial metric regarding 'Pennants'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Pennants"
+      },
+      {
+        "card_id": "2.5.08",
+        "front": "What is the core importance of 'Wedges' in the study of Chart patterns?",
+        "back": "Crucial metric regarding 'Wedges'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Wedges"
+      },
+      {
+        "card_id": "2.5.09",
+        "front": "What is the core importance of 'Cup and handle' in the study of Chart patterns?",
+        "back": "Crucial metric regarding 'Cup and handle'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Cup and handle"
+      },
+      {
+        "card_id": "2.5.10",
+        "front": "What is the core importance of 'Rectangles' in the study of Chart patterns?",
+        "back": "Crucial metric regarding 'Rectangles'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Rectangles"
+      }
+    ]
+  },
+  "3.1": {
+    "topic_id": "3.1",
+    "topic_title": "Moving averages",
+    "module_id": "S3",
+    "cards": [
+      {
+        "card_id": "3.1.01",
+        "front": "What is the core importance of 'Simple MA (SMA)' in the study of Moving averages?",
+        "back": "Crucial metric regarding 'Simple MA (SMA)'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Simple MA (SMA)"
+      },
+      {
+        "card_id": "3.1.02",
+        "front": "What is the core importance of 'Exponential MA (EMA)' in the study of Moving averages?",
+        "back": "Crucial metric regarding 'Exponential MA (EMA)'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Exponential MA (EMA)"
+      },
+      {
+        "card_id": "3.1.03",
+        "front": "What is the core importance of 'Golden Cross' in the study of Moving averages?",
+        "back": "Crucial metric regarding 'Golden Cross'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Golden Cross"
+      },
+      {
+        "card_id": "3.1.04",
+        "front": "What is the core importance of 'Death Cross' in the study of Moving averages?",
+        "back": "Crucial metric regarding 'Death Cross'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Death Cross"
+      },
+      {
+        "card_id": "3.1.05",
+        "front": "What is the core importance of 'Bollinger Bands' in the study of Moving averages?",
+        "back": "Crucial metric regarding 'Bollinger Bands'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Bollinger Bands"
+      },
+      {
+        "card_id": "3.1.06",
+        "front": "What is the core importance of 'MA envelopes' in the study of Moving averages?",
+        "back": "Crucial metric regarding 'MA envelopes'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "MA envelopes"
+      },
+      {
+        "card_id": "3.1.07",
+        "front": "What is the core importance of 'Whipsaws' in the study of Moving averages?",
+        "back": "Crucial metric regarding 'Whipsaws'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Whipsaws"
+      },
+      {
+        "card_id": "3.1.08",
+        "front": "What is the core importance of 'Lagging indicators' in the study of Moving averages?",
+        "back": "Crucial metric regarding 'Lagging indicators'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Lagging indicators"
+      },
+      {
+        "card_id": "3.1.09",
+        "front": "What is the core importance of 'Ribbons' in the study of Moving averages?",
+        "back": "Crucial metric regarding 'Ribbons'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Ribbons"
+      },
+      {
+        "card_id": "3.1.10",
+        "front": "What is the core importance of 'Time settings' in the study of Moving averages?",
+        "back": "Crucial metric regarding 'Time settings'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Time settings"
+      }
+    ]
+  },
+  "3.2": {
+    "topic_id": "3.2",
+    "topic_title": "Momentum oscillators",
+    "module_id": "S3",
+    "cards": [
+      {
+        "card_id": "3.2.01",
+        "front": "What is the core importance of 'RSI levels' in the study of Momentum oscillators?",
+        "back": "Crucial metric regarding 'RSI levels'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "RSI levels"
+      },
+      {
+        "card_id": "3.2.02",
+        "front": "What is the core importance of 'Stochastics (%K/%D)' in the study of Momentum oscillators?",
+        "back": "Crucial metric regarding 'Stochastics (%K/%D)'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Stochastics (%K/%D)"
+      },
+      {
+        "card_id": "3.2.03",
+        "front": "What is the core importance of 'MACD lines' in the study of Momentum oscillators?",
+        "back": "Crucial metric regarding 'MACD lines'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "MACD lines"
+      },
+      {
+        "card_id": "3.2.04",
+        "front": "What is the core importance of 'Rate of Change (ROC)' in the study of Momentum oscillators?",
+        "back": "Crucial metric regarding 'Rate of Change (ROC)'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Rate of Change (ROC)"
+      },
+      {
+        "card_id": "3.2.05",
+        "front": "What is the core importance of 'Williams %R' in the study of Momentum oscillators?",
+        "back": "Crucial metric regarding 'Williams %R'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Williams %R"
+      },
+      {
+        "card_id": "3.2.06",
+        "front": "What is the core importance of 'CCI index' in the study of Momentum oscillators?",
+        "back": "Crucial metric regarding 'CCI index'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "CCI index"
+      },
+      {
+        "card_id": "3.2.07",
+        "front": "What is the core importance of 'Overbought extremes' in the study of Momentum oscillators?",
+        "back": "Crucial metric regarding 'Overbought extremes'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Overbought extremes"
+      },
+      {
+        "card_id": "3.2.08",
+        "front": "What is the core importance of 'Oversold extremes' in the study of Momentum oscillators?",
+        "back": "Crucial metric regarding 'Oversold extremes'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Oversold extremes"
+      },
+      {
+        "card_id": "3.2.09",
+        "front": "What is the core importance of 'Centerline crosses' in the study of Momentum oscillators?",
+        "back": "Crucial metric regarding 'Centerline crosses'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Centerline crosses"
+      },
+      {
+        "card_id": "3.2.10",
+        "front": "What is the core importance of 'Oscillator smoothing' in the study of Momentum oscillators?",
+        "back": "Crucial metric regarding 'Oscillator smoothing'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Oscillator smoothing"
+      }
+    ]
+  },
+  "3.3": {
+    "topic_id": "3.3",
+    "topic_title": "Divergence & confirmation",
+    "module_id": "S3",
+    "cards": [
+      {
+        "card_id": "3.3.01",
+        "front": "What is the core importance of 'Bullish divergence' in the study of Divergence & confirmation?",
+        "back": "Crucial metric regarding 'Bullish divergence'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Bullish divergence"
+      },
+      {
+        "card_id": "3.3.02",
+        "front": "What is the core importance of 'Bearish divergence' in the study of Divergence & confirmation?",
+        "back": "Crucial metric regarding 'Bearish divergence'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Bearish divergence"
+      },
+      {
+        "card_id": "3.3.03",
+        "front": "What is the core importance of 'Hidden divergence' in the study of Divergence & confirmation?",
+        "back": "Crucial metric regarding 'Hidden divergence'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Hidden divergence"
+      },
+      {
+        "card_id": "3.3.04",
+        "front": "What is the core importance of 'Class A vs B vs C' in the study of Divergence & confirmation?",
+        "back": "Crucial metric regarding 'Class A vs B vs C'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Class A vs B vs C"
+      },
+      {
+        "card_id": "3.3.05",
+        "front": "What is the core importance of 'Failure swings' in the study of Divergence & confirmation?",
+        "back": "Crucial metric regarding 'Failure swings'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Failure swings"
+      },
+      {
+        "card_id": "3.3.06",
+        "front": "What is the core importance of 'Oscillator peaks' in the study of Divergence & confirmation?",
+        "back": "Crucial metric regarding 'Oscillator peaks'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Oscillator peaks"
+      },
+      {
+        "card_id": "3.3.07",
+        "front": "What is the core importance of 'Price confirmation' in the study of Divergence & confirmation?",
+        "back": "Crucial metric regarding 'Price confirmation'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Price confirmation"
+      },
+      {
+        "card_id": "3.3.08",
+        "front": "What is the core importance of 'False signals' in the study of Divergence & confirmation?",
+        "back": "Crucial metric regarding 'False signals'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "False signals"
+      },
+      {
+        "card_id": "3.3.09",
+        "front": "What is the core importance of 'Volume divergence' in the study of Divergence & confirmation?",
+        "back": "Crucial metric regarding 'Volume divergence'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Volume divergence"
+      },
+      {
+        "card_id": "3.3.10",
+        "front": "What is the core importance of 'Multi-timeframe' in the study of Divergence & confirmation?",
+        "back": "Crucial metric regarding 'Multi-timeframe'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Multi-timeframe"
+      }
+    ]
+  },
+  "3.4": {
+    "topic_id": "3.4",
+    "topic_title": "Volume analysis",
+    "module_id": "S3",
+    "cards": [
+      {
+        "card_id": "3.4.01",
+        "front": "What is the core importance of 'Volume with trends' in the study of Volume analysis?",
+        "back": "Crucial metric regarding 'Volume with trends'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Volume with trends"
+      },
+      {
+        "card_id": "3.4.02",
+        "front": "What is the core importance of 'Climax volume' in the study of Volume analysis?",
+        "back": "Crucial metric regarding 'Climax volume'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Climax volume"
+      },
+      {
+        "card_id": "3.4.03",
+        "front": "What is the core importance of 'On-Balance Volume (OBV)' in the study of Volume analysis?",
+        "back": "Crucial metric regarding 'On-Balance Volume (OBV)'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "On-Balance Volume (OBV)"
+      },
+      {
+        "card_id": "3.4.04",
+        "front": "What is the core importance of 'Volume Rate of Change' in the study of Volume analysis?",
+        "back": "Crucial metric regarding 'Volume Rate of Change'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Volume Rate of Change"
+      },
+      {
+        "card_id": "3.4.05",
+        "front": "What is the core importance of 'Chaikin Money Flow' in the study of Volume analysis?",
+        "back": "Crucial metric regarding 'Chaikin Money Flow'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Chaikin Money Flow"
+      },
+      {
+        "card_id": "3.4.06",
+        "front": "What is the core importance of 'Volume Profile' in the study of Volume analysis?",
+        "back": "Crucial metric regarding 'Volume Profile'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Volume Profile"
+      },
+      {
+        "card_id": "3.4.07",
+        "front": "What is the core importance of 'POC level' in the study of Volume analysis?",
+        "back": "Crucial metric regarding 'POC level'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "POC level"
+      },
+      {
+        "card_id": "3.4.08",
+        "front": "What is the core importance of 'Value area' in the study of Volume analysis?",
+        "back": "Crucial metric regarding 'Value area'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Value area"
+      },
+      {
+        "card_id": "3.4.09",
+        "front": "What is the core importance of 'Low volume nodes' in the study of Volume analysis?",
+        "back": "Crucial metric regarding 'Low volume nodes'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Low volume nodes"
+      },
+      {
+        "card_id": "3.4.10",
+        "front": "What is the core importance of 'High volume nodes' in the study of Volume analysis?",
+        "back": "Crucial metric regarding 'High volume nodes'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "High volume nodes"
+      }
+    ]
+  },
+  "3.5": {
+    "topic_id": "3.5",
+    "topic_title": "Basic statistics",
+    "module_id": "S3",
+    "cards": [
+      {
+        "card_id": "3.5.01",
+        "front": "What is the core importance of 'Standard deviation' in the study of Basic statistics?",
+        "back": "Crucial metric regarding 'Standard deviation'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Standard deviation"
+      },
+      {
+        "card_id": "3.5.02",
+        "front": "What is the core importance of 'Mean/Median/Mode' in the study of Basic statistics?",
+        "back": "Crucial metric regarding 'Mean/Median/Mode'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Mean/Median/Mode"
+      },
+      {
+        "card_id": "3.5.03",
+        "front": "What is the core importance of 'Normal distribution' in the study of Basic statistics?",
+        "back": "Crucial metric regarding 'Normal distribution'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Normal distribution"
+      },
+      {
+        "card_id": "3.5.04",
+        "front": "What is the core importance of 'Z-scores' in the study of Basic statistics?",
+        "back": "Crucial metric regarding 'Z-scores'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Z-scores"
+      },
+      {
+        "card_id": "3.5.05",
+        "front": "What is the core importance of 'Variance' in the study of Basic statistics?",
+        "back": "Crucial metric regarding 'Variance'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Variance"
+      },
+      {
+        "card_id": "3.5.06",
+        "front": "What is the core importance of 'Skewness' in the study of Basic statistics?",
+        "back": "Crucial metric regarding 'Skewness'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Skewness"
+      },
+      {
+        "card_id": "3.5.07",
+        "front": "What is the core importance of 'Kurtosis' in the study of Basic statistics?",
+        "back": "Crucial metric regarding 'Kurtosis'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Kurtosis"
+      },
+      {
+        "card_id": "3.5.08",
+        "front": "What is the core importance of 'Correlation' in the study of Basic statistics?",
+        "back": "Crucial metric regarding 'Correlation'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Correlation"
+      },
+      {
+        "card_id": "3.5.09",
+        "front": "What is the core importance of 'Beta coefficient' in the study of Basic statistics?",
+        "back": "Crucial metric regarding 'Beta coefficient'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Beta coefficient"
+      },
+      {
+        "card_id": "3.5.10",
+        "front": "What is the core importance of 'Regression lines' in the study of Basic statistics?",
+        "back": "Crucial metric regarding 'Regression lines'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Regression lines"
+      }
+    ]
+  },
+  "4.1": {
+    "topic_id": "4.1",
+    "topic_title": "Position sizing",
+    "module_id": "S4",
+    "cards": [
+      {
+        "card_id": "4.1.01",
+        "front": "What is the core importance of '2% risk rule' in the study of Position sizing?",
+        "back": "Crucial metric regarding '2% risk rule'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "2% risk rule"
+      },
+      {
+        "card_id": "4.1.02",
+        "front": "What is the core importance of 'Stop distance' in the study of Position sizing?",
+        "back": "Crucial metric regarding 'Stop distance'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Stop distance"
+      },
+      {
+        "card_id": "4.1.03",
+        "front": "What is the core importance of 'Pip/Tick value' in the study of Position sizing?",
+        "back": "Crucial metric regarding 'Pip/Tick value'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Pip/Tick value"
+      },
+      {
+        "card_id": "4.1.04",
+        "front": "What is the core importance of 'Leverage calculation' in the study of Position sizing?",
+        "back": "Crucial metric regarding 'Leverage calculation'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Leverage calculation"
+      },
+      {
+        "card_id": "4.1.05",
+        "front": "What is the core importance of 'Fixed fractional' in the study of Position sizing?",
+        "back": "Crucial metric regarding 'Fixed fractional'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Fixed fractional"
+      },
+      {
+        "card_id": "4.1.06",
+        "front": "What is the core importance of 'Fixed ratio' in the study of Position sizing?",
+        "back": "Crucial metric regarding 'Fixed ratio'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Fixed ratio"
+      },
+      {
+        "card_id": "4.1.07",
+        "front": "What is the core importance of 'Kelly criterion' in the study of Position sizing?",
+        "back": "Crucial metric regarding 'Kelly criterion'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Kelly criterion"
+      },
+      {
+        "card_id": "4.1.08",
+        "front": "What is the core importance of 'Margin requirements' in the study of Position sizing?",
+        "back": "Crucial metric regarding 'Margin requirements'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Margin requirements"
+      },
+      {
+        "card_id": "4.1.09",
+        "front": "What is the core importance of 'Optimal f' in the study of Position sizing?",
+        "back": "Crucial metric regarding 'Optimal f'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Optimal f"
+      },
+      {
+        "card_id": "4.1.10",
+        "front": "What is the core importance of 'Sizing adjustments' in the study of Position sizing?",
+        "back": "Crucial metric regarding 'Sizing adjustments'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Sizing adjustments"
+      }
+    ]
+  },
+  "4.2": {
+    "topic_id": "4.2",
+    "topic_title": "Risk/Reward & expectancy",
+    "module_id": "S4",
+    "cards": [
+      {
+        "card_id": "4.2.01",
+        "front": "What is the core importance of 'Risk/Reward ratio' in the study of Risk/Reward & expectancy?",
+        "back": "Crucial metric regarding 'Risk/Reward ratio'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Risk/Reward ratio"
+      },
+      {
+        "card_id": "4.2.02",
+        "front": "What is the core importance of 'Expectancy formula' in the study of Risk/Reward & expectancy?",
+        "back": "Crucial metric regarding 'Expectancy formula'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Expectancy formula"
+      },
+      {
+        "card_id": "4.2.03",
+        "front": "What is the core importance of 'Win rate limits' in the study of Risk/Reward & expectancy?",
+        "back": "Crucial metric regarding 'Win rate limits'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Win rate limits"
+      },
+      {
+        "card_id": "4.2.04",
+        "front": "What is the core importance of 'Profit factor' in the study of Risk/Reward & expectancy?",
+        "back": "Crucial metric regarding 'Profit factor'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Profit factor"
+      },
+      {
+        "card_id": "4.2.05",
+        "front": "What is the core importance of 'Maximum adverse excursion' in the study of Risk/Reward & expectancy?",
+        "back": "Crucial metric regarding 'Maximum adverse excursion'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Maximum adverse excursion"
+      },
+      {
+        "card_id": "4.2.06",
+        "front": "What is the core importance of 'Maximum favorable excursion' in the study of Risk/Reward & expectancy?",
+        "back": "Crucial metric regarding 'Maximum favorable excursion'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Maximum favorable excursion"
+      },
+      {
+        "card_id": "4.2.07",
+        "front": "What is the core importance of 'Risk of ruin' in the study of Risk/Reward & expectancy?",
+        "back": "Crucial metric regarding 'Risk of ruin'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Risk of ruin"
+      },
+      {
+        "card_id": "4.2.08",
+        "front": "What is the core importance of 'Sharpe ratio' in the study of Risk/Reward & expectancy?",
+        "back": "Crucial metric regarding 'Sharpe ratio'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Sharpe ratio"
+      },
+      {
+        "card_id": "4.2.09",
+        "front": "What is the core importance of 'Sortino ratio' in the study of Risk/Reward & expectancy?",
+        "back": "Crucial metric regarding 'Sortino ratio'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Sortino ratio"
+      },
+      {
+        "card_id": "4.2.10",
+        "front": "What is the core importance of 'Payoff ratio' in the study of Risk/Reward & expectancy?",
+        "back": "Crucial metric regarding 'Payoff ratio'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Payoff ratio"
+      }
+    ]
+  },
+  "4.3": {
+    "topic_id": "4.3",
+    "topic_title": "Drawdown & recovery math",
+    "module_id": "S4",
+    "cards": [
+      {
+        "card_id": "4.3.01",
+        "front": "What is the core importance of 'Drawdown definition' in the study of Drawdown & recovery math?",
+        "back": "Crucial metric regarding 'Drawdown definition'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Drawdown definition"
+      },
+      {
+        "card_id": "4.3.02",
+        "front": "What is the core importance of 'Max drawdown' in the study of Drawdown & recovery math?",
+        "back": "Crucial metric regarding 'Max drawdown'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Max drawdown"
+      },
+      {
+        "card_id": "4.3.03",
+        "front": "What is the core importance of 'Recovery requirements' in the study of Drawdown & recovery math?",
+        "back": "Crucial metric regarding 'Recovery requirements'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Recovery requirements"
+      },
+      {
+        "card_id": "4.3.04",
+        "front": "What is the core importance of 'Asymmetrical risk' in the study of Drawdown & recovery math?",
+        "back": "Crucial metric regarding 'Asymmetrical risk'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Asymmetrical risk"
+      },
+      {
+        "card_id": "4.3.05",
+        "front": "What is the core importance of 'Compounding effects' in the study of Drawdown & recovery math?",
+        "back": "Crucial metric regarding 'Compounding effects'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Compounding effects"
+      },
+      {
+        "card_id": "4.3.06",
+        "front": "What is the core importance of 'Peak to trough' in the study of Drawdown & recovery math?",
+        "back": "Crucial metric regarding 'Peak to trough'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Peak to trough"
+      },
+      {
+        "card_id": "4.3.07",
+        "front": "What is the core importance of 'Underwater curve' in the study of Drawdown & recovery math?",
+        "back": "Crucial metric regarding 'Underwater curve'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Underwater curve"
+      },
+      {
+        "card_id": "4.3.08",
+        "front": "What is the core importance of 'Recovery timelines' in the study of Drawdown & recovery math?",
+        "back": "Crucial metric regarding 'Recovery timelines'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Recovery timelines"
+      },
+      {
+        "card_id": "4.3.09",
+        "front": "What is the core importance of 'Capital preservation' in the study of Drawdown & recovery math?",
+        "back": "Crucial metric regarding 'Capital preservation'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Capital preservation"
+      },
+      {
+        "card_id": "4.3.10",
+        "front": "What is the core importance of 'Risk tolerance' in the study of Drawdown & recovery math?",
+        "back": "Crucial metric regarding 'Risk tolerance'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Risk tolerance"
+      }
+    ]
+  },
+  "4.4": {
+    "topic_id": "4.4",
+    "topic_title": "Portfolio & money management",
+    "module_id": "S4",
+    "cards": [
+      {
+        "card_id": "4.4.01",
+        "front": "What is the core importance of 'Diversification' in the study of Portfolio & money management?",
+        "back": "Crucial metric regarding 'Diversification'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Diversification"
+      },
+      {
+        "card_id": "4.4.02",
+        "front": "What is the core importance of 'Asset correlation' in the study of Portfolio & money management?",
+        "back": "Crucial metric regarding 'Asset correlation'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Asset correlation"
+      },
+      {
+        "card_id": "4.4.03",
+        "front": "What is the core importance of 'Rebalancing' in the study of Portfolio & money management?",
+        "back": "Crucial metric regarding 'Rebalancing'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Rebalancing"
+      },
+      {
+        "card_id": "4.4.04",
+        "front": "What is the core importance of 'Asset allocation' in the study of Portfolio & money management?",
+        "back": "Crucial metric regarding 'Asset allocation'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Asset allocation"
+      },
+      {
+        "card_id": "4.4.05",
+        "front": "What is the core importance of 'Hedging strategies' in the study of Portfolio & money management?",
+        "back": "Crucial metric regarding 'Hedging strategies'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Hedging strategies"
+      },
+      {
+        "card_id": "4.4.06",
+        "front": "What is the core importance of 'Systemic risk' in the study of Portfolio & money management?",
+        "back": "Crucial metric regarding 'Systemic risk'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Systemic risk"
+      },
+      {
+        "card_id": "4.4.07",
+        "front": "What is the core importance of 'Unsystemic risk' in the study of Portfolio & money management?",
+        "back": "Crucial metric regarding 'Unsystemic risk'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Unsystemic risk"
+      },
+      {
+        "card_id": "4.4.08",
+        "front": "What is the core importance of 'Beta weighting' in the study of Portfolio & money management?",
+        "back": "Crucial metric regarding 'Beta weighting'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Beta weighting"
+      },
+      {
+        "card_id": "4.4.09",
+        "front": "What is the core importance of 'Capital allocation' in the study of Portfolio & money management?",
+        "back": "Crucial metric regarding 'Capital allocation'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Capital allocation"
+      },
+      {
+        "card_id": "4.4.10",
+        "front": "What is the core importance of 'Modern Portfolio Theory' in the study of Portfolio & money management?",
+        "back": "Crucial metric regarding 'Modern Portfolio Theory'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Modern Portfolio Theory"
+      }
+    ]
+  },
+  "4.5": {
+    "topic_id": "4.5",
+    "topic_title": "System testing & backtesting",
+    "module_id": "S4",
+    "cards": [
+      {
+        "card_id": "4.5.01",
+        "front": "What is the core importance of 'Curve fitting' in the study of System testing & backtesting?",
+        "back": "Crucial metric regarding 'Curve fitting'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Curve fitting"
+      },
+      {
+        "card_id": "4.5.02",
+        "front": "What is the core importance of 'Out-of-sample testing' in the study of System testing & backtesting?",
+        "back": "Crucial metric regarding 'Out-of-sample testing'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Out-of-sample testing"
+      },
+      {
+        "card_id": "4.5.03",
+        "front": "What is the core importance of 'Walk-forward analysis' in the study of System testing & backtesting?",
+        "back": "Crucial metric regarding 'Walk-forward analysis'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Walk-forward analysis"
+      },
+      {
+        "card_id": "4.5.04",
+        "front": "What is the core importance of 'Monte Carlo sims' in the study of System testing & backtesting?",
+        "back": "Crucial metric regarding 'Monte Carlo sims'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Monte Carlo sims"
+      },
+      {
+        "card_id": "4.5.05",
+        "front": "What is the core importance of 'Slippage costs' in the study of System testing & backtesting?",
+        "back": "Crucial metric regarding 'Slippage costs'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Slippage costs"
+      },
+      {
+        "card_id": "4.5.06",
+        "front": "What is the core importance of 'Execution delay' in the study of System testing & backtesting?",
+        "back": "Crucial metric regarding 'Execution delay'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Execution delay"
+      },
+      {
+        "card_id": "4.5.07",
+        "front": "What is the core importance of 'Data bias' in the study of System testing & backtesting?",
+        "back": "Crucial metric regarding 'Data bias'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Data bias"
+      },
+      {
+        "card_id": "4.5.08",
+        "front": "What is the core importance of 'Look-ahead bias' in the study of System testing & backtesting?",
+        "back": "Crucial metric regarding 'Look-ahead bias'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Look-ahead bias"
+      },
+      {
+        "card_id": "4.5.09",
+        "front": "What is the core importance of 'Degrees of freedom' in the study of System testing & backtesting?",
+        "back": "Crucial metric regarding 'Degrees of freedom'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Degrees of freedom"
+      },
+      {
+        "card_id": "4.5.10",
+        "front": "What is the core importance of 'Robustness' in the study of System testing & backtesting?",
+        "back": "Crucial metric regarding 'Robustness'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Robustness"
+      }
+    ]
+  },
+  "5.1": {
+    "topic_id": "5.1",
+    "topic_title": "Exchange types",
+    "module_id": "S5",
+    "cards": [
+      {
+        "card_id": "5.1.01",
+        "front": "What is the core importance of 'Centralized exchanges' in the study of Exchange types?",
+        "back": "Crucial metric regarding 'Centralized exchanges'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Centralized exchanges"
+      },
+      {
+        "card_id": "5.1.02",
+        "front": "What is the core importance of 'Decentralized markets' in the study of Exchange types?",
+        "back": "Crucial metric regarding 'Decentralized markets'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Decentralized markets"
+      },
+      {
+        "card_id": "5.1.03",
+        "front": "What is the core importance of 'Dark pools' in the study of Exchange types?",
+        "back": "Crucial metric regarding 'Dark pools'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Dark pools"
+      },
+      {
+        "card_id": "5.1.04",
+        "front": "What is the core importance of 'ECNs' in the study of Exchange types?",
+        "back": "Crucial metric regarding 'ECNs'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "ECNs"
+      },
+      {
+        "card_id": "5.1.05",
+        "front": "What is the core importance of 'OTC desks' in the study of Exchange types?",
+        "back": "Crucial metric regarding 'OTC desks'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "OTC desks"
+      },
+      {
+        "card_id": "5.1.06",
+        "front": "What is the core importance of 'Primary markets' in the study of Exchange types?",
+        "back": "Crucial metric regarding 'Primary markets'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Primary markets"
+      },
+      {
+        "card_id": "5.1.07",
+        "front": "What is the core importance of 'Secondary markets' in the study of Exchange types?",
+        "back": "Crucial metric regarding 'Secondary markets'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Secondary markets"
+      },
+      {
+        "card_id": "5.1.08",
+        "front": "What is the core importance of 'Auction matching' in the study of Exchange types?",
+        "back": "Crucial metric regarding 'Auction matching'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Auction matching"
+      },
+      {
+        "card_id": "5.1.09",
+        "front": "What is the core importance of 'Crossing networks' in the study of Exchange types?",
+        "back": "Crucial metric regarding 'Crossing networks'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Crossing networks"
+      },
+      {
+        "card_id": "5.1.10",
+        "front": "What is the core importance of 'Clearing houses' in the study of Exchange types?",
+        "back": "Crucial metric regarding 'Clearing houses'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Clearing houses"
+      }
+    ]
+  },
+  "5.2": {
+    "topic_id": "5.2",
+    "topic_title": "Order types & execution",
+    "module_id": "S5",
+    "cards": [
+      {
+        "card_id": "5.2.01",
+        "front": "What is the core importance of 'Market orders' in the study of Order types & execution?",
+        "back": "Crucial metric regarding 'Market orders'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Market orders"
+      },
+      {
+        "card_id": "5.2.02",
+        "front": "What is the core importance of 'Limit orders' in the study of Order types & execution?",
+        "back": "Crucial metric regarding 'Limit orders'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Limit orders"
+      },
+      {
+        "card_id": "5.2.03",
+        "front": "What is the core importance of 'Stop orders' in the study of Order types & execution?",
+        "back": "Crucial metric regarding 'Stop orders'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Stop orders"
+      },
+      {
+        "card_id": "5.2.04",
+        "front": "What is the core importance of 'Trailing stops' in the study of Order types & execution?",
+        "back": "Crucial metric regarding 'Trailing stops'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Trailing stops"
+      },
+      {
+        "card_id": "5.2.05",
+        "front": "What is the core importance of 'Fill-or-kill' in the study of Order types & execution?",
+        "back": "Crucial metric regarding 'Fill-or-kill'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Fill-or-kill"
+      },
+      {
+        "card_id": "5.2.06",
+        "front": "What is the core importance of 'Good-til-canceled' in the study of Order types & execution?",
+        "back": "Crucial metric regarding 'Good-til-canceled'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Good-til-canceled"
+      },
+      {
+        "card_id": "5.2.07",
+        "front": "What is the core importance of 'Iceberg orders' in the study of Order types & execution?",
+        "back": "Crucial metric regarding 'Iceberg orders'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Iceberg orders"
+      },
+      {
+        "card_id": "5.2.08",
+        "front": "What is the core importance of 'Order routing' in the study of Order types & execution?",
+        "back": "Crucial metric regarding 'Order routing'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Order routing"
+      },
+      {
+        "card_id": "5.2.09",
+        "front": "What is the core importance of 'Slippage' in the study of Order types & execution?",
+        "back": "Crucial metric regarding 'Slippage'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Slippage"
+      },
+      {
+        "card_id": "5.2.10",
+        "front": "What is the core importance of 'Latency' in the study of Order types & execution?",
+        "back": "Crucial metric regarding 'Latency'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Latency"
+      }
+    ]
+  },
+  "5.3": {
+    "topic_id": "5.3",
+    "topic_title": "Settlement & clearing",
+    "module_id": "S5",
+    "cards": [
+      {
+        "card_id": "5.3.01",
+        "front": "What is the core importance of 'T+2 standard' in the study of Settlement & clearing?",
+        "back": "Crucial metric regarding 'T+2 standard'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "T+2 standard"
+      },
+      {
+        "card_id": "5.3.02",
+        "front": "What is the core importance of 'Clearing process' in the study of Settlement & clearing?",
+        "back": "Crucial metric regarding 'Clearing process'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Clearing process"
+      },
+      {
+        "card_id": "5.3.03",
+        "front": "What is the core importance of 'Counterparty risk' in the study of Settlement & clearing?",
+        "back": "Crucial metric regarding 'Counterparty risk'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Counterparty risk"
+      },
+      {
+        "card_id": "5.3.04",
+        "front": "What is the core importance of 'Margin calls' in the study of Settlement & clearing?",
+        "back": "Crucial metric regarding 'Margin calls'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Margin calls"
+      },
+      {
+        "card_id": "5.3.05",
+        "front": "What is the core importance of 'Mark to market' in the study of Settlement & clearing?",
+        "back": "Crucial metric regarding 'Mark to market'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Mark to market"
+      },
+      {
+        "card_id": "5.3.06",
+        "front": "What is the core importance of 'Custodians' in the study of Settlement & clearing?",
+        "back": "Crucial metric regarding 'Custodians'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Custodians"
+      },
+      {
+        "card_id": "5.3.07",
+        "front": "What is the core importance of 'Delivery vs Payment' in the study of Settlement & clearing?",
+        "back": "Crucial metric regarding 'Delivery vs Payment'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Delivery vs Payment"
+      },
+      {
+        "card_id": "5.3.08",
+        "front": "What is the core importance of 'Novation' in the study of Settlement & clearing?",
+        "back": "Crucial metric regarding 'Novation'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Novation"
+      },
+      {
+        "card_id": "5.3.09",
+        "front": "What is the core importance of 'Default funds' in the study of Settlement & clearing?",
+        "back": "Crucial metric regarding 'Default funds'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Default funds"
+      },
+      {
+        "card_id": "5.3.10",
+        "front": "What is the core importance of 'Fails' in the study of Settlement & clearing?",
+        "back": "Crucial metric regarding 'Fails'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Fails"
+      }
+    ]
+  },
+  "5.4": {
+    "topic_id": "5.4",
+    "topic_title": "Instruments (CFDs, futures, options)",
+    "module_id": "S5",
+    "cards": [
+      {
+        "card_id": "5.4.01",
+        "front": "What is the core importance of 'CFD definition' in the study of Instruments (CFDs, futures, options)?",
+        "back": "Crucial metric regarding 'CFD definition'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "CFD definition"
+      },
+      {
+        "card_id": "5.4.02",
+        "front": "What is the core importance of 'Futures contracts' in the study of Instruments (CFDs, futures, options)?",
+        "back": "Crucial metric regarding 'Futures contracts'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Futures contracts"
+      },
+      {
+        "card_id": "5.4.03",
+        "front": "What is the core importance of 'Options Greeks' in the study of Instruments (CFDs, futures, options)?",
+        "back": "Crucial metric regarding 'Options Greeks'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Options Greeks"
+      },
+      {
+        "card_id": "5.4.04",
+        "front": "What is the core importance of 'Strike price' in the study of Instruments (CFDs, futures, options)?",
+        "back": "Crucial metric regarding 'Strike price'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Strike price"
+      },
+      {
+        "card_id": "5.4.05",
+        "front": "What is the core importance of 'Expiration dates' in the study of Instruments (CFDs, futures, options)?",
+        "back": "Crucial metric regarding 'Expiration dates'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Expiration dates"
+      },
+      {
+        "card_id": "5.4.06",
+        "front": "What is the core importance of 'Premium costs' in the study of Instruments (CFDs, futures, options)?",
+        "back": "Crucial metric regarding 'Premium costs'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Premium costs"
+      },
+      {
+        "card_id": "5.4.07",
+        "front": "What is the core importance of 'Leverage' in the study of Instruments (CFDs, futures, options)?",
+        "back": "Crucial metric regarding 'Leverage'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Leverage"
+      },
+      {
+        "card_id": "5.4.08",
+        "front": "What is the core importance of 'Forward contracts' in the study of Instruments (CFDs, futures, options)?",
+        "back": "Crucial metric regarding 'Forward contracts'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Forward contracts"
+      },
+      {
+        "card_id": "5.4.09",
+        "front": "What is the core importance of 'Swaps' in the study of Instruments (CFDs, futures, options)?",
+        "back": "Crucial metric regarding 'Swaps'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Swaps"
+      },
+      {
+        "card_id": "5.4.10",
+        "front": "What is the core importance of 'Underlying assets' in the study of Instruments (CFDs, futures, options)?",
+        "back": "Crucial metric regarding 'Underlying assets'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Underlying assets"
+      }
+    ]
+  },
+  "5.5": {
+    "topic_id": "5.5",
+    "topic_title": "Global regulation concepts",
+    "module_id": "S5",
+    "cards": [
+      {
+        "card_id": "5.5.01",
+        "front": "What is the core importance of 'SEC / FINRA' in the study of Global regulation concepts?",
+        "back": "Crucial metric regarding 'SEC / FINRA'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "SEC / FINRA"
+      },
+      {
+        "card_id": "5.5.02",
+        "front": "What is the core importance of 'FCA standards' in the study of Global regulation concepts?",
+        "back": "Crucial metric regarding 'FCA standards'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "FCA standards"
+      },
+      {
+        "card_id": "5.5.03",
+        "front": "What is the core importance of 'ESMA leverage caps' in the study of Global regulation concepts?",
+        "back": "Crucial metric regarding 'ESMA leverage caps'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "ESMA leverage caps"
+      },
+      {
+        "card_id": "5.5.04",
+        "front": "What is the core importance of 'AML tracking' in the study of Global regulation concepts?",
+        "back": "Crucial metric regarding 'AML tracking'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "AML tracking"
+      },
+      {
+        "card_id": "5.5.05",
+        "front": "What is the core importance of 'KYC procedures' in the study of Global regulation concepts?",
+        "back": "Crucial metric regarding 'KYC procedures'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "KYC procedures"
+      },
+      {
+        "card_id": "5.5.06",
+        "front": "What is the core importance of 'Insider trading' in the study of Global regulation concepts?",
+        "back": "Crucial metric regarding 'Insider trading'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Insider trading"
+      },
+      {
+        "card_id": "5.5.07",
+        "front": "What is the core importance of 'Market abuse' in the study of Global regulation concepts?",
+        "back": "Crucial metric regarding 'Market abuse'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Market abuse"
+      },
+      {
+        "card_id": "5.5.08",
+        "front": "What is the core importance of 'Cross-border rules' in the study of Global regulation concepts?",
+        "back": "Crucial metric regarding 'Cross-border rules'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Cross-border rules"
+      },
+      {
+        "card_id": "5.5.09",
+        "front": "What is the core importance of 'Client money rules' in the study of Global regulation concepts?",
+        "back": "Crucial metric regarding 'Client money rules'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Client money rules"
+      },
+      {
+        "card_id": "5.5.10",
+        "front": "What is the core importance of 'Reporting' in the study of Global regulation concepts?",
+        "back": "Crucial metric regarding 'Reporting'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Reporting"
+      }
+    ]
+  },
+  "6.1": {
+    "topic_id": "6.1",
+    "topic_title": "Code of ethics",
+    "module_id": "S6",
+    "cards": [
+      {
+        "card_id": "6.1.01",
+        "front": "What is the core importance of 'Client interests first' in the study of Code of ethics?",
+        "back": "Crucial metric regarding 'Client interests first'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Client interests first"
+      },
+      {
+        "card_id": "6.1.02",
+        "front": "What is the core importance of 'Integrity' in the study of Code of ethics?",
+        "back": "Crucial metric regarding 'Integrity'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Integrity"
+      },
+      {
+        "card_id": "6.1.03",
+        "front": "What is the core importance of 'Professionalism' in the study of Code of ethics?",
+        "back": "Crucial metric regarding 'Professionalism'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Professionalism"
+      },
+      {
+        "card_id": "6.1.04",
+        "front": "What is the core importance of 'Dignity' in the study of Code of ethics?",
+        "back": "Crucial metric regarding 'Dignity'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Dignity"
+      },
+      {
+        "card_id": "6.1.05",
+        "front": "What is the core importance of 'Independence' in the study of Code of ethics?",
+        "back": "Crucial metric regarding 'Independence'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Independence"
+      },
+      {
+        "card_id": "6.1.06",
+        "front": "What is the core importance of 'Objectivity' in the study of Code of ethics?",
+        "back": "Crucial metric regarding 'Objectivity'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Objectivity"
+      },
+      {
+        "card_id": "6.1.07",
+        "front": "What is the core importance of 'Conflicts of interest' in the study of Code of ethics?",
+        "back": "Crucial metric regarding 'Conflicts of interest'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Conflicts of interest"
+      },
+      {
+        "card_id": "6.1.08",
+        "front": "What is the core importance of 'Loyalty' in the study of Code of ethics?",
+        "back": "Crucial metric regarding 'Loyalty'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Loyalty"
+      },
+      {
+        "card_id": "6.1.09",
+        "front": "What is the core importance of 'Plagiarism avoidance' in the study of Code of ethics?",
+        "back": "Crucial metric regarding 'Plagiarism avoidance'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Plagiarism avoidance"
+      },
+      {
+        "card_id": "6.1.10",
+        "front": "What is the core importance of 'Public trust' in the study of Code of ethics?",
+        "back": "Crucial metric regarding 'Public trust'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Public trust"
+      }
+    ]
+  },
+  "6.2": {
+    "topic_id": "6.2",
+    "topic_title": "Market integrity",
+    "module_id": "S6",
+    "cards": [
+      {
+        "card_id": "6.2.01",
+        "front": "What is the core importance of 'Front running' in the study of Market integrity?",
+        "back": "Crucial metric regarding 'Front running'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Front running"
+      },
+      {
+        "card_id": "6.2.02",
+        "front": "What is the core importance of 'Spoofing' in the study of Market integrity?",
+        "back": "Crucial metric regarding 'Spoofing'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Spoofing"
+      },
+      {
+        "card_id": "6.2.03",
+        "front": "What is the core importance of 'Wash trading' in the study of Market integrity?",
+        "back": "Crucial metric regarding 'Wash trading'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Wash trading"
+      },
+      {
+        "card_id": "6.2.04",
+        "front": "What is the core importance of 'Pump and dump' in the study of Market integrity?",
+        "back": "Crucial metric regarding 'Pump and dump'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Pump and dump"
+      },
+      {
+        "card_id": "6.2.05",
+        "front": "What is the core importance of 'Insider tips' in the study of Market integrity?",
+        "back": "Crucial metric regarding 'Insider tips'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Insider tips"
+      },
+      {
+        "card_id": "6.2.06",
+        "front": "What is the core importance of 'Cornering markets' in the study of Market integrity?",
+        "back": "Crucial metric regarding 'Cornering markets'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Cornering markets"
+      },
+      {
+        "card_id": "6.2.07",
+        "front": "What is the core importance of 'Price fixing' in the study of Market integrity?",
+        "back": "Crucial metric regarding 'Price fixing'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Price fixing"
+      },
+      {
+        "card_id": "6.2.08",
+        "front": "What is the core importance of 'Painting the tape' in the study of Market integrity?",
+        "back": "Crucial metric regarding 'Painting the tape'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Painting the tape"
+      },
+      {
+        "card_id": "6.2.09",
+        "front": "What is the core importance of 'False rumors' in the study of Market integrity?",
+        "back": "Crucial metric regarding 'False rumors'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "False rumors"
+      },
+      {
+        "card_id": "6.2.10",
+        "front": "What is the core importance of 'Trade manipulation' in the study of Market integrity?",
+        "back": "Crucial metric regarding 'Trade manipulation'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Trade manipulation"
+      }
+    ]
+  },
+  "6.3": {
+    "topic_id": "6.3",
+    "topic_title": "Professional standards",
+    "module_id": "S6",
+    "cards": [
+      {
+        "card_id": "6.3.01",
+        "front": "What is the core importance of 'Fair dealing' in the study of Professional standards?",
+        "back": "Crucial metric regarding 'Fair dealing'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Fair dealing"
+      },
+      {
+        "card_id": "6.3.02",
+        "front": "What is the core importance of 'Suitable advice' in the study of Professional standards?",
+        "back": "Crucial metric regarding 'Suitable advice'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Suitable advice"
+      },
+      {
+        "card_id": "6.3.03",
+        "front": "What is the core importance of 'Disclosure' in the study of Professional standards?",
+        "back": "Crucial metric regarding 'Disclosure'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Disclosure"
+      },
+      {
+        "card_id": "6.3.04",
+        "front": "What is the core importance of 'Performance presentation' in the study of Professional standards?",
+        "back": "Crucial metric regarding 'Performance presentation'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Performance presentation"
+      },
+      {
+        "card_id": "6.3.05",
+        "front": "What is the core importance of 'Confidentiality' in the study of Professional standards?",
+        "back": "Crucial metric regarding 'Confidentiality'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Confidentiality"
+      },
+      {
+        "card_id": "6.3.06",
+        "front": "What is the core importance of 'Loyalty to employer' in the study of Professional standards?",
+        "back": "Crucial metric regarding 'Loyalty to employer'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Loyalty to employer"
+      },
+      {
+        "card_id": "6.3.07",
+        "front": "What is the core importance of 'Referral fees' in the study of Professional standards?",
+        "back": "Crucial metric regarding 'Referral fees'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Referral fees"
+      },
+      {
+        "card_id": "6.3.08",
+        "front": "What is the core importance of 'Gifts policy' in the study of Professional standards?",
+        "back": "Crucial metric regarding 'Gifts policy'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Gifts policy"
+      },
+      {
+        "card_id": "6.3.09",
+        "front": "What is the core importance of 'Knowledge of law' in the study of Professional standards?",
+        "back": "Crucial metric regarding 'Knowledge of law'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Knowledge of law"
+      },
+      {
+        "card_id": "6.3.10",
+        "front": "What is the core importance of 'Supervision' in the study of Professional standards?",
+        "back": "Crucial metric regarding 'Supervision'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Supervision"
+      }
+    ]
+  },
+  "6.4": {
+    "topic_id": "6.4",
+    "topic_title": "Trading psychology",
+    "module_id": "S6",
+    "cards": [
+      {
+        "card_id": "6.4.01",
+        "front": "What is the core importance of 'Emotional discipline' in the study of Trading psychology?",
+        "back": "Crucial metric regarding 'Emotional discipline'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Emotional discipline"
+      },
+      {
+        "card_id": "6.4.02",
+        "front": "What is the core importance of 'Trading journal' in the study of Trading psychology?",
+        "back": "Crucial metric regarding 'Trading journal'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Trading journal"
+      },
+      {
+        "card_id": "6.4.03",
+        "front": "What is the core importance of 'Performance anxiety' in the study of Trading psychology?",
+        "back": "Crucial metric regarding 'Performance anxiety'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Performance anxiety"
+      },
+      {
+        "card_id": "6.4.04",
+        "front": "What is the core importance of 'Patience' in the study of Trading psychology?",
+        "back": "Crucial metric regarding 'Patience'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Patience"
+      },
+      {
+        "card_id": "6.4.05",
+        "front": "What is the core importance of 'Revenge trading' in the study of Trading psychology?",
+        "back": "Crucial metric regarding 'Revenge trading'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Revenge trading"
+      },
+      {
+        "card_id": "6.4.06",
+        "front": "What is the core importance of 'Boredom trades' in the study of Trading psychology?",
+        "back": "Crucial metric regarding 'Boredom trades'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Boredom trades"
+      },
+      {
+        "card_id": "6.4.07",
+        "front": "What is the core importance of 'Stress management' in the study of Trading psychology?",
+        "back": "Crucial metric regarding 'Stress management'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Stress management"
+      },
+      {
+        "card_id": "6.4.08",
+        "front": "What is the core importance of 'Routine building' in the study of Trading psychology?",
+        "back": "Crucial metric regarding 'Routine building'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Routine building"
+      },
+      {
+        "card_id": "6.4.09",
+        "front": "What is the core importance of 'Self-awareness' in the study of Trading psychology?",
+        "back": "Crucial metric regarding 'Self-awareness'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Self-awareness"
+      },
+      {
+        "card_id": "6.4.10",
+        "front": "What is the core importance of 'Consistency' in the study of Trading psychology?",
+        "back": "Crucial metric regarding 'Consistency'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Consistency"
+      }
+    ]
+  },
+  "6.5": {
+    "topic_id": "6.5",
+    "topic_title": "Trader ethics",
+    "module_id": "S6",
+    "cards": [
+      {
+        "card_id": "6.5.01",
+        "front": "What is the core importance of 'Record keeping (7 yrs)' in the study of Trader ethics?",
+        "back": "Crucial metric regarding 'Record keeping (7 yrs)'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Record keeping (7 yrs)"
+      },
+      {
+        "card_id": "6.5.02",
+        "front": "What is the core importance of 'Accuracy in quotes' in the study of Trader ethics?",
+        "back": "Crucial metric regarding 'Accuracy in quotes'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Accuracy in quotes"
+      },
+      {
+        "card_id": "6.5.03",
+        "front": "What is the core importance of 'Fiduciary duty' in the study of Trader ethics?",
+        "back": "Crucial metric regarding 'Fiduciary duty'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Fiduciary duty"
+      },
+      {
+        "card_id": "6.5.04",
+        "front": "What is the core importance of 'Trade allocation' in the study of Trader ethics?",
+        "back": "Crucial metric regarding 'Trade allocation'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Trade allocation"
+      },
+      {
+        "card_id": "6.5.05",
+        "front": "What is the core importance of 'Soft dollars rules' in the study of Trader ethics?",
+        "back": "Crucial metric regarding 'Soft dollars rules'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Soft dollars rules"
+      },
+      {
+        "card_id": "6.5.06",
+        "front": "What is the core importance of 'Personal accounts' in the study of Trader ethics?",
+        "back": "Crucial metric regarding 'Personal accounts'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Personal accounts"
+      },
+      {
+        "card_id": "6.5.07",
+        "front": "What is the core importance of 'Best execution' in the study of Trader ethics?",
+        "back": "Crucial metric regarding 'Best execution'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Best execution"
+      },
+      {
+        "card_id": "6.5.08",
+        "front": "What is the core importance of 'Fee transparency' in the study of Trader ethics?",
+        "back": "Crucial metric regarding 'Fee transparency'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Fee transparency"
+      },
+      {
+        "card_id": "6.5.09",
+        "front": "What is the core importance of 'Continuous learning' in the study of Trader ethics?",
+        "back": "Crucial metric regarding 'Continuous learning'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Continuous learning"
+      },
+      {
+        "card_id": "6.5.10",
+        "front": "What is the core importance of 'Whistleblowing' in the study of Trader ethics?",
+        "back": "Crucial metric regarding 'Whistleblowing'. Mastering this allows appropriate strategy structuring mapped to official CMT criteria.",
+        "key_point": "Whistleblowing"
+      }
+    ]
+  }
+}
